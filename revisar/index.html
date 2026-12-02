@@ -213,6 +213,7 @@ function card(v) {
 function open(code, keepSeq) {
   if (!keepSeq) seq = visibleList().map(v => v.code);
   current = videos.find(v => v.code === code); if (!current) return;
+  history.replaceState(null, "", "#" + code);
   const i = seq.indexOf(code);
   $("#dpos").textContent = i >= 0 ? `${i+1} de ${seq.length}` : "";
   $("#dprev").disabled = i <= 0; $("#dnext").disabled = i < 0 || i >= seq.length - 1;
@@ -261,7 +262,8 @@ function micStart() {
 }
 $("#dmic").onclick = () => rec ? micStop() : micStart();
 function closeDlg() {
-  micStop(); $("#dvideo").pause(); $("#dvideo").removeAttribute("src"); $("#dvideo").load(); $("#dlg").close(); }
+  micStop(); $("#dvideo").pause(); $("#dvideo").removeAttribute("src"); $("#dvideo").load(); $("#dlg").close();
+  history.replaceState(null, "", location.pathname + location.search); }
 
 async function send(v, note, done) {
   const body = new URLSearchParams({ [F_VERDICT]: v, [F_NOTE]: note, [F_CODE]: current.code });
@@ -345,10 +347,17 @@ document.addEventListener("keydown", e => {
 $("#dclose").onclick = closeDlg;
 $("#dx").onclick = closeDlg;
 $("#dlg").addEventListener("cancel", e => { e.preventDefault(); closeDlg(); });
+// Link directo a un video: …/revisar/#CAT35 abre ese video con el Va / No va (lo usan las fichas del GPT de Seba).
+function openFromHash() {
+  const code = decodeURIComponent(location.hash.slice(1)).trim().toUpperCase();
+  if (code && videos.some(v => v.code === code) && (!current || current.code !== code || !$("#dlg").open)) open(code);
+}
+window.addEventListener("hashchange", openFromHash);
 
 (async () => {
   videos = await fetch("videos.json").then(r => r.json());
   render();
+  openFromHash();
   const ok = await loadSheet();
   $("#sync").textContent = ok ? "Respuestas al día" : "Mostrando lo guardado en este navegador";
   render();
