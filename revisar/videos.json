@@ -17,15 +17,15 @@
   "titulo": "Capítulo 2 Cómo funciona",
   "drive_url": "https://drive.google.com/file/d/10qgYPIC3Pnrx6t6KlOmVoXpdqjx-D-ue/view",
   "video": "../videos/largos/cap2-como-funciona-es-horizontal-v2.mp4",
-  "dur": 91,
+  "dur": 104,
   "confuso": false,
   "top": 4,
-  "voz": "elevenlabs",
+  "voz": "generica",
   "rehecho": {
-   "version": "v4",
-   "fecha": "2026-12-14T22:00:00-03:00",
-   "video": "../videos/rehechos/CAT03-v4.mp4",
-   "nota": "Una sola voz (ElevenLabs), voz más clara y música mucho más baja (la voz estaba grabada muy baja). Sin la frase de la voz de mujer: las 4 opciones (descargás, flujo, isla de edición, redes) quedan en pantalla. Sin «Pedí tu demo»."
+   "version": "v5",
+   "fecha": "2026-12-14T23:00:00-03:00",
+   "video": "../videos/rehechos/CAT03-v5.mp4",
+   "nota": "Una sola voz en todo el capítulo (voz genérica provisoria; se cambia a ElevenLabs cuando se apruebe). La voz vuelve a nombrar las 4 opciones. Música más baja y sin «Pedí tu demo»."
   }
  },
  {
