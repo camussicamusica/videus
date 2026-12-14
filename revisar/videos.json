@@ -86,10 +86,16 @@
   "titulo": "Promo El gurú",
   "drive_url": "https://drive.google.com/file/d/1Nm0io73YO7g_W66yv8OdPzTBeiW1nMSV/view",
   "video": "../videos/v3/guru-es-horizontal.mp4",
-  "dur": 81,
+  "dur": 80,
   "confuso": false,
   "top": 10,
-  "voz": "elevenlabs"
+  "voz": "elevenlabs",
+  "rehecho": {
+   "version": "v2",
+   "fecha": "2026-12-14T20:00:00-03:00",
+   "video": "../videos/rehechos/CAT10-v2.mp4",
+   "nota": "Igual que antes (voz ElevenLabs), sin el cierre «Agendá una llamada» ni el botón de demo: termina en «¿Qué le preguntarías primero?» y el logo. Música más baja."
+  }
  },
  {
   "code": "CAT11",
