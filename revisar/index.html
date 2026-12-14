@@ -11,7 +11,7 @@
   color-scheme: dark;
   --bg: #17191a; --panel: #212426; --line: #33383a;
   --fg: #eef0ee; --muted: #9aa3a3; --orange: #e0623a;
-  --va: #3ddc84; --nova: #ff4d42; --pend: #8a8f86;
+  --va: #3ddc84; --nova: #ff4d42; --pend: #8a8f86; --reh: #a78bfa;
   --display: "Archivo", "Helvetica Neue", Arial, sans-serif;
   --body: "IBM Plex Sans", -apple-system, "Segoe UI", sans-serif;
 }
@@ -49,6 +49,16 @@ h2.prod { font: 600 13px var(--body); letter-spacing: .08em; text-transform: upp
 .dur { position: absolute; right: 6px; bottom: 6px; background: rgba(0,0,0,.75); font-size: 12px; padding: 1px 6px; border-radius: 4px; }
 .badge { position: absolute; left: 6px; top: 6px; font: 600 12px var(--body); padding: 2px 8px; border-radius: 99px; background: rgba(0,0,0,.75); }
 .badge.va { background: var(--va); color: #0b1a10; } .badge.nova { background: var(--nova); color: #fff; }
+.badge.reh { background: var(--reh); color: #fff; }
+.card.reh { border-color: var(--reh); box-shadow: 0 0 0 1px var(--reh) inset; }
+.voz { display: inline-flex; align-items: center; gap: 5px; font: 600 11px var(--body); padding: 2px 8px; border-radius: 99px; margin-top: 6px; }
+.voz::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+.voz.gen { color: #ff6b62; background: rgba(255,77,66,.14); }
+.voz.el { color: #3ddc84; background: rgba(61,220,132,.14); }
+.voz.unk { color: var(--muted); background: rgba(154,163,163,.14); }
+.prev { color: var(--muted); font-size: 12px; margin-top: 6px; border-left: 2px solid var(--reh); padding-left: 8px; white-space: pre-wrap; }
+.dreh { margin: 6px 0 0; font-size: 13px; color: var(--fg); background: rgba(167,139,250,.12); border-left: 3px solid var(--reh); padding: 6px 10px; border-radius: 6px; }
+.dreh a { color: var(--muted); }
 .badge.conf { background: #ffd60a; color: #1a1600; left: auto; right: 6px; top: 6px; }
 .meta { padding: 10px 12px 12px; }
 .code { font: 600 12px var(--body); color: var(--orange); }
@@ -127,7 +137,8 @@ textarea { width: 100%; min-height: 84px; background: var(--bg); color: var(--fg
   <button type="button" class="x" id="dx" aria-label="Cerrar">✕</button>
   <video id="dvideo" controls playsinline preload="metadata"></video>
   <div class="dbody">
-    <div class="dhead"><span class="pos" id="dpos"></span><span class="code" id="dcode"></span><h3 id="dtitle"></h3><a id="ddrive" target="_blank" rel="noopener">Original en Drive ↗</a></div>
+    <div class="dhead"><span class="pos" id="dpos"></span><span class="code" id="dcode"></span><h3 id="dtitle"></h3><a id="ddrive" target="_blank" rel="noopener">Original en Drive ↗</a><span id="dvoz"></span></div>
+    <div class="dreh" id="dreh" hidden></div>
     <div class="verdict" role="group" aria-label="¿Va o no va?">
       <button type="button" class="bva" data-v="Va" aria-pressed="false">Va</button>
       <button type="button" class="bnova" data-v="No va" aria-pressed="false">No va</button>
@@ -157,11 +168,20 @@ const sheetState = {};          // code -> {v, note, t}
 let localState = {};            // code -> {v, note, t}
 try { localState = JSON.parse(localStorage.getItem(LKEY) || "{}"); } catch (e) {}
 
-function state(code) {
+function rawState(code) {
   const a = sheetState[code], b = localState[code];
   const s = (a && b) ? (b.t > a.t ? b : a) : (a || b || null);
   return s && s.v === "Borrado" ? null : s;
 }
+// Rehecho (Sofía 14/12): a video remade after Seba's feedback shows in violet and goes back to «Sin revisar»
+// until someone reviews the new version; the old feedback stays visible as «Antes».
+const rehT = v => v && v.rehecho ? Date.parse(v.rehecho.fecha) : 0;
+function isReh(code) { const v = videos.find(x => x.code === code); const s = rawState(code); return !!(v && v.rehecho) && (!s || s.t < rehT(v)); }
+function prevState(code) { return isReh(code) ? rawState(code) : null; }
+function state(code) { return isReh(code) ? null : rawState(code); }
+const VOZ = {generica: ["gen", "Voz genérica"], elevenlabs: ["el", "Voz ElevenLabs"]};
+const vozTag = v => { const [c, t] = VOZ[v.voz] || ["unk", "Voz sin verificar"]; return `<span class="voz ${c}">${t}</span>`; };
+const srcOf = v => (v.rehecho && v.rehecho.video) || v.video;
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const fmt = s => s ? `${Math.floor(s/60)}:${String(s%60).padStart(2,"0")}` : "";
@@ -173,7 +193,8 @@ function render() {
   videos.forEach(v => { const s = state(v.code); if (s) s.v === "Va" ? va++ : nova++; });
   const n = videos.length;
   $("#bv").style.width = (va/n*100) + "%"; $("#bn").style.width = (nova/n*100) + "%";
-  $("#count").innerHTML = `${va+nova} de ${n} revisados <small>· ${va} va · ${nova} no va</small>`;
+  const nreh = videos.filter(v => isReh(v.code)).length, ngen = videos.filter(v => v.voz === "generica").length;
+  $("#count").innerHTML = `${va+nova} de ${n} revisados <small>· ${va} va · ${nova} no va${nreh ? ` · <span style="color:var(--reh)">${nreh} rehechos para revisar</span>` : ""} · <span style="color:#ff6b62">${ngen} con voz genérica</span></small>`;
 
   const list = visibleList();
   if (!list.length) { $("#main").innerHTML = `<p class="empty">${view==="pend" ? "No queda nada por revisar acá. 🎉" : "Todavía no revisaste ninguno."}</p>`; return; }
@@ -203,11 +224,15 @@ function visibleList() {
 }
 function card(v) {
   const s = state(v.code);
-  const badge = s ? `<span class="badge ${s.v==="Va"?"va":"nova"}">${esc(s.v)}</span>` : "";
-  return `<button type="button" class="card" data-code="${v.code}">
-    <div class="thumb"><img loading="lazy" src="thumbs/${v.code}.jpg" alt="">${badge}${v.confuso?'<span class="badge conf">En «Confusos»</span>':""}${v.top ? `<span class="rank">#${v.top}</span>` : ""}<span class="dur">${fmt(v.dur)}</span></div>
+  const reh = isReh(v.code), p = prevState(v.code);
+  const badge = reh ? `<span class="badge reh">Rehecho ${esc(v.rehecho.version)} · revisar</span>`
+    : s ? `<span class="badge ${s.v==="Va"?"va":"nova"}">${esc(s.v)}</span>${v.rehecho ? `<span class="badge reh" style="left:auto;right:6px">Rehecho ${esc(v.rehecho.version)}</span>` : ""}` : "";
+  return `<button type="button" class="card${reh ? " reh" : ""}" data-code="${v.code}">
+    <div class="thumb"><img loading="lazy" src="thumbs/${v.thumb || v.code}.jpg" alt="">${badge}${v.confuso?'<span class="badge conf">En «Confusos»</span>':""}${v.top ? `<span class="rank">#${v.top}</span>` : ""}<span class="dur">${fmt(v.dur)}</span></div>
     <div class="meta"><div class="code">${v.code}</div><div class="tit">${esc(v.titulo)}</div><div class="cat">${esc(v.categoria)}</div>
-    ${s && s.note ? `<div class="note">${esc(s.note)}</div>` : ""}</div></button>`;
+    ${vozTag(v)}
+    ${s && s.note ? `<div class="note">${esc(s.note)}</div>` : ""}
+    ${p ? `<div class="prev">Antes (${esc(p.v)}): ${esc(p.note || "sin nota")}</div>` : ""}</div></button>`;
 }
 
 function open(code, keepSeq) {
@@ -223,7 +248,12 @@ function open(code, keepSeq) {
   $("#dcode").textContent = current.code;
   $("#dtitle").textContent = current.titulo;
   $("#ddrive").href = current.drive_url;
-  $("#dvideo").src = current.video;
+  $("#dvideo").src = srcOf(current);
+  $("#dvoz").innerHTML = vozTag(current);
+  $("#ddrive").textContent = current.rehecho ? "Versión anterior en Drive ↗" : "Original en Drive ↗";
+  const r = current.rehecho, pv = prevState(code);
+  $("#dreh").hidden = !r;
+  if (r) $("#dreh").innerHTML = `<b>Rehecho ${esc(r.version)}</b> (${esc(r.fecha.slice(0,10))}): ${esc(r.nota || "")}${pv ? `<br>Feedback anterior (${esc(pv.v)}): ${esc(pv.note || "sin nota")}` : ""}<br><a href="${esc(current.video)}" target="_blank" rel="noopener">Ver la versión anterior ↗</a>`;
   $("#dnote").value = s ? (s.note || "") : "";
   $("#dmsg").textContent = s ? "Ya revisado: si cambiás algo, se guarda la nueva respuesta." : "";
   $("#ddel").hidden = !s;
