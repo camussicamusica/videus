@@ -22,10 +22,10 @@
   "top": 4,
   "voz": "elevenlabs",
   "rehecho": {
-   "version": "v3",
-   "fecha": "2026-12-14T21:00:00-03:00",
-   "video": "../videos/rehechos/CAT03-v3.mp4",
-   "nota": "Una sola voz (ElevenLabs): sin la frase de la voz de mujer; las 4 opciones (descargás, flujo, isla de edición, redes) quedan en pantalla. Música más baja y sin «Pedí tu demo»."
+   "version": "v4",
+   "fecha": "2026-12-14T22:00:00-03:00",
+   "video": "../videos/rehechos/CAT03-v4.mp4",
+   "nota": "Una sola voz (ElevenLabs), voz más clara y música mucho más baja (la voz estaba grabada muy baja). Sin la frase de la voz de mujer: las 4 opciones (descargás, flujo, isla de edición, redes) quedan en pantalla. Sin «Pedí tu demo»."
   }
  },
  {
