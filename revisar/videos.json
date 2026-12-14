@@ -407,7 +407,13 @@
   "video": "../videos/v3/difamacion-es-horizontal.mp4",
   "dur": 28,
   "confuso": false,
-  "voz": "elevenlabs"
+  "voz": "elevenlabs",
+  "rehecho": {
+   "version": "v2",
+   "fecha": "2026-12-14T23:30:00-03:00",
+   "video": "../videos/rehechos/CAT37-v2.mp4",
+   "nota": "El texto ahora dice «Este es un ladrón», igual que la voz (en pantalla, en el buscador y en los subtítulos). Sin botón de demo. Misma voz ElevenLabs."
+  }
  },
  {
   "code": "CAT38",
