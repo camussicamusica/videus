@@ -822,9 +822,15 @@
   "titulo": "Qué hace",
   "drive_url": "https://drive.google.com/file/d/1OzBUGQMp4xPDnyhar0VCveZ6Bo-cs3h3/view",
   "video": "../videos/round2/auditor.mp4",
-  "dur": 83,
+  "dur": 73,
   "confuso": false,
-  "voz": "generica"
+  "voz": "generica",
+  "rehecho": {
+   "version": "v2",
+   "fecha": "2026-12-15T02:00:00-03:00",
+   "video": "../videos/rehechos/AUD02-v2.mp4",
+   "nota": "Apertura nueva para el canal: «¿Qué salió al aire ayer en tu canal…? ¿Y los avisos que tenés pautados para tus clientes, salieron de verdad?». El resto igual, sin «Pedí tu demo». Voz genérica provisoria."
+  }
  },
  {
   "code": "RR01",
