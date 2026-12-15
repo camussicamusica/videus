@@ -409,10 +409,10 @@
   "confuso": false,
   "voz": "generica",
   "rehecho": {
-   "version": "v3",
-   "fecha": "2026-12-15T00:30:00-03:00",
-   "video": "../videos/rehechos/CAT37-v3.mp4",
-   "nota": "Guion nuevo con contexto: a un canal le llega una carta documento de un diputado; con ViDeus Catalog encuentra el minuto exacto. Voz genérica provisoria (se cambia a ElevenLabs al aprobar)."
+   "version": "v4",
+   "fecha": "2026-12-15T01:00:00-03:00",
+   "video": "../videos/rehechos/CAT37-v4.mp4",
+   "nota": "Guion nuevo con contexto: a un canal le llega una carta documento de un diputado; con ViDeus Catalog encuentra el minuto exacto. Cierra con 3way.com.ar (sin «demo»). Voz genérica provisoria (se cambia a ElevenLabs al aprobar)."
   }
  },
  {
