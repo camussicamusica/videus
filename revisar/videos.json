@@ -176,9 +176,15 @@
   "titulo": "Promo Sumamos, no reemplazamos",
   "drive_url": "https://drive.google.com/file/d/1a1k8W0SrSiAA26oKU4PRR1fXjiQ8qQ_S/view",
   "video": "../videos/v3/sumamos-es-horizontal.mp4",
-  "dur": 56,
+  "dur": 43,
   "confuso": false,
-  "voz": "elevenlabs"
+  "voz": "generica",
+  "rehecho": {
+   "version": "v2",
+   "fecha": "2026-12-15T03:00:00-03:00",
+   "video": "../videos/rehechos/CAT17-v2.mp4",
+   "nota": "Guion nuevo: no cambiás tu sistema (mismos usuarios, permisos y originales), pero sí cambia la forma de trabajar: antes buscar y mirar horas, ahora le preguntás al archivo. Cierra con 3way.com.ar, sin «demo». Voz genérica provisoria."
+  }
  },
  {
   "code": "CAT18",
