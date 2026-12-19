@@ -1,0 +1,1939 @@
+{
+ "CAT02": {
+  "para": "Directivos y responsables de archivo de canales, productoras, universidades y empresas que graban mucho.",
+  "idea": "Tener décadas de video guardado no sirve si no lo podés encontrar; ViDeus Catalog lo mira y lo escucha para que preguntes en vez de buscar.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/largos/cap1-el-problema-es-horizontal.mp4",
+    "dl": "1p3JgB6EFcGwS8IyPi28mluCOKe_trTxR",
+    "mb": 1.4
+   },
+   {
+    "id": "ES",
+    "f": "vertical",
+    "src": "videos/largos/cap1-el-problema-es-vertical.mp4",
+    "dl": "1_f2bMHC8PwTPoQQ9vnQ7rSPIsBnjcAdy",
+    "mb": 1.7
+   },
+   {
+    "id": "EN",
+    "f": "horizontal",
+    "src": "videos/largos/cap1-el-problema-en-horizontal.mp4",
+    "dl": "1vI8uyiaSB8-9PgPMBeDIIsLXo-o2DG7d",
+    "mb": 1.4
+   },
+   {
+    "id": "EN",
+    "f": "vertical",
+    "src": "videos/largos/cap1-el-problema-en-vertical.mp4",
+    "dl": "15TKv5mJ_H__VqLNOaawWOezrZcWxJ1zH",
+    "mb": 1.8
+   }
+  ],
+  "usos": [
+   {
+    "f": "2026-12-04",
+    "c": "Instagram",
+    "q": "Andrés",
+    "n": "",
+    "l": ""
+   }
+  ]
+ },
+ "CAT03": {
+  "para": "Responsables de archivo, producción y tecnología (CTO, jefe de postproducción) que quieren entender qué hace el producto.",
+  "idea": "Catalog funciona en cuatro pasos (juntar, entender, preguntar, usar) y te lleva del archivo al minuto exacto en minutos, no en semanas.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/largos/cap2-como-funciona-es-horizontal-v2.mp4",
+    "dl": "17PZXQRefFKslo0evMouU-JE9G9qUOIr2",
+    "mb": 3.4
+   },
+   {
+    "id": "ES",
+    "f": "vertical",
+    "src": "videos/largos/cap2-como-funciona-es-vertical.mp4",
+    "dl": "1J_tXHNofqpgZzI4PqfTgOBfXosDZWewx",
+    "mb": 3.0
+   },
+   {
+    "id": "EN",
+    "f": "horizontal",
+    "src": "videos/largos/cap2-como-funciona-en-horizontal.mp4",
+    "dl": "1yHzBHFWTlsG0cqjE7bl7VYNRV7DSjLXy",
+    "mb": 2.6
+   },
+   {
+    "id": "EN",
+    "f": "vertical",
+    "src": "videos/largos/cap2-como-funciona-en-vertical.mp4",
+    "dl": "1bgmsMaLdmGUvKC1xQ8EIURUxsuSi598u",
+    "mb": 3.1
+   }
+  ],
+  "mbReh": 23.9
+ },
+ "CAT04": {
+  "para": "Responsables de seguridad, legales, tecnología y dirección en canales, reguladores, universidades, gobierno y empresas con material sensible.",
+  "idea": "Tu archivo no sale de tu red: Catalog corre en tus servidores, no cobra por uso, no reemplaza tus sistemas y vos controlás quién ve qué.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/largos/cap3-por-que-confiar-es-horizontal.mp4",
+    "dl": "1FXiSqG6wXh1ggClkDcTIzhfiDmT2W0Jx",
+    "mb": 2.0
+   },
+   {
+    "id": "ES",
+    "f": "vertical",
+    "src": "videos/largos/cap3-por-que-confiar-es-vertical.mp4",
+    "dl": "1ECPcxtvZ_-rVf9zWXUQoQv_uegmKsLdf",
+    "mb": 2.5
+   },
+   {
+    "id": "EN",
+    "f": "horizontal",
+    "src": "videos/largos/cap3-por-que-confiar-en-horizontal.mp4",
+    "dl": "1WZQw-OUD5-pm3LL7hSS3uXRT0YAup3ok",
+    "mb": 2.0
+   },
+   {
+    "id": "EN",
+    "f": "vertical",
+    "src": "videos/largos/cap3-por-que-confiar-en-vertical.mp4",
+    "dl": "1wdys3EWElSslmxTyJR3Wwbcdemw4zBmY",
+    "mb": 2.5
+   }
+  ]
+ },
+ "CAT05": {
+  "para": "Dueños, gerentes y productores de canales y productoras con décadas de programas; áreas comerciales de contenidos.",
+  "idea": "Para una productora o un canal, el archivo deja de ser un costo de almacenamiento y pasa a ser una línea de negocio que se puede ofrecer.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/largos/cap4-productoras-es-horizontal.mp4",
+    "dl": "1ivEMaLQ9U5sycFfVB8o7Rj8YJ6dxxEnk",
+    "mb": 2.3
+   },
+   {
+    "id": "ES",
+    "f": "vertical",
+    "src": "videos/largos/cap4-productoras-es-vertical.mp4",
+    "dl": "12fUhaR8FA9dKkCwVO5-PWUCp425IZ-Y8",
+    "mb": 2.9
+   },
+   {
+    "id": "EN",
+    "f": "horizontal",
+    "src": "videos/largos/cap4-productoras-en-horizontal.mp4",
+    "dl": "17zKS0zpJketK8s6jG_QGrfGysXxQHHy_",
+    "mb": 2.3
+   },
+   {
+    "id": "EN",
+    "f": "vertical",
+    "src": "videos/largos/cap4-productoras-en-vertical.mp4",
+    "dl": "1LGoHz5hQQ2R66FDeJ6BKUlwAUtDdMWpr",
+    "mb": 2.9
+   }
+  ]
+ },
+ "CAT06": {
+  "para": "Universidades, bibliotecas y organismos internacionales, museos, gobiernos y grandes marcas con archivo audiovisual.",
+  "idea": "Universidades, organismos internacionales, museos y marcas globales tienen su memoria en video; Catalog la convierte en una biblioteca que responde y se puede curar y licenciar.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/largos/cap4-instituciones-es-horizontal.mp4",
+    "dl": "1qid08axhGRRpyCIxlh3fLqSY0q4Hng1A",
+    "mb": 2.4
+   },
+   {
+    "id": "ES",
+    "f": "vertical",
+    "src": "videos/largos/cap4-instituciones-es-vertical.mp4",
+    "dl": "1di-6ZuZqk3lQO5ffacYIuui57PTmhTVW",
+    "mb": 3.0
+   },
+   {
+    "id": "EN",
+    "f": "horizontal",
+    "src": "videos/largos/cap4-instituciones-en-horizontal.mp4",
+    "dl": "1aCz-Jh8t7zpPrwTRPr2ItICZkvABd4_s",
+    "mb": 2.4
+   },
+   {
+    "id": "EN",
+    "f": "vertical",
+    "src": "videos/largos/cap4-instituciones-en-vertical.mp4",
+    "dl": "12WsLH9eiYKR4fp5rdfYXrEiptpMuHetb",
+    "mb": 2.9
+   }
+  ]
+ },
+ "CAT07": {
+  "para": "Dueños y directivos de medios, productoras y empresas con archivo que piensan en nuevos negocios y contenidos.",
+  "idea": "Cuando el archivo se puede encontrar deja de ser un depósito y pasa a ser materia prima: da ideas, se muestra y se vende, y se conecta a tu propia IA.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/largos/cap5-lo-que-tu-archivo-puede-hacer-es-horizontal.mp4",
+    "dl": "1ky06qGm0ZKJUqXQBs4Giezg3ZjmK-drn",
+    "mb": 1.4
+   },
+   {
+    "id": "ES",
+    "f": "vertical",
+    "src": "videos/largos/cap5-lo-que-tu-archivo-puede-hacer-es-vertical.mp4",
+    "dl": "1j0D5JJW1_27eGw9Ou0pzXvc1Sx9z4xnt",
+    "mb": 1.7
+   },
+   {
+    "id": "EN",
+    "f": "horizontal",
+    "src": "videos/largos/cap5-lo-que-tu-archivo-puede-hacer-en-horizontal.mp4",
+    "dl": "1i4QHSl4oEQj6OEouLqoHmX7NnYVtmc-H",
+    "mb": 1.5
+   },
+   {
+    "id": "EN",
+    "f": "vertical",
+    "src": "videos/largos/cap5-lo-que-tu-archivo-puede-hacer-en-vertical.mp4",
+    "dl": "1bHCgGFaunZXlC129mcwtqTOqDuNKmmaq",
+    "mb": 1.8
+   }
+  ]
+ },
+ "CAT08": {
+  "para": "Inversores (medios y broadcast, fondos de software B2B e IA, tecnología para gobierno), socios estratégicos.",
+  "idea": "Detrás de Catalog hay una empresa con más de 20 años de historia y clientes que ya confían, y el mercado es cualquiera que tenga un archivo de video.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/largos/cap6-inversores-es-horizontal.mp4",
+    "dl": "1HW2u93KRbZU8SLve3t0ITTsk-O7DV1q9",
+    "mb": 2.1
+   },
+   {
+    "id": "ES",
+    "f": "vertical",
+    "src": "videos/largos/cap6-inversores-es-vertical.mp4",
+    "dl": "1E9Gp2HpkTfKEpp-lBBLxhPuahE53V530",
+    "mb": 2.6
+   },
+   {
+    "id": "EN",
+    "f": "horizontal",
+    "src": "videos/largos/cap6-inversores-en-horizontal.mp4",
+    "dl": "1iktvaBHCIqXw8_QipJBbTXEi_ndSu5jj",
+    "mb": 2.2
+   },
+   {
+    "id": "EN",
+    "f": "vertical",
+    "src": "videos/largos/cap6-inversores-en-vertical.mp4",
+    "dl": "1w8GdVAt9CPUwjVwgNEvvMM_a7dvDF1dl",
+    "mb": 2.7
+   }
+  ]
+ },
+ "CAT10": {
+  "para": "Dueños y directivos de canales, productoras y empresas con un archivo enorme que nunca miraron en serio.",
+  "idea": "Imaginate un gurú que sabe todo sobre tu archivo (cuándo se grabó, quién habla, quién aparece, qué se dijo y en qué segundo): ese gurú existe y es ViDeus Catalog.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/v3/guru-es-horizontal.mp4",
+    "dl": "1Xgr97MX0KBRH00yOCxNkG6bMZlE9baBe",
+    "mb": 2.7
+   },
+   {
+    "id": "ES",
+    "f": "vertical",
+    "src": "videos/v3/guru-es-vertical.mp4",
+    "dl": "1g1DciK9zDvdTLtm9eoQug6L4Cz4EsxgR",
+    "mb": 3.2
+   },
+   {
+    "id": "EN",
+    "f": "horizontal",
+    "src": "videos/v3/guru-en-horizontal.mp4",
+    "dl": "1G9Ive6Y2_atZoPyTQfzwWQh_fNZmVvVf",
+    "mb": 2.6
+   },
+   {
+    "id": "EN",
+    "f": "vertical",
+    "src": "videos/v3/guru-en-vertical.mp4",
+    "dl": "1DQXb_9EmiFXK944qHCT-KS9u2AXO7oKN",
+    "mb": 3.0
+   }
+  ],
+  "mbReh": 24.5,
+  "usos": [
+   {
+    "f": "2026-12-17",
+    "c": "Mailing",
+    "q": "Andrés",
+    "n": "",
+    "l": "https://www.3way.com.ar/videos/catalog/el-guru/"
+   }
+  ]
+ },
+ "CAT11": {
+  "para": "Responsables de TI, seguridad y dirección de canales, reguladores, gobierno, universidades y empresas con material sensible.",
+  "idea": "Con ViDeus Catalog la inteligencia artificial trabaja sobre tu archivo adentro de tu red: no hay nube externa y la factura no crece con el uso.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/v3/v02-es-horizontal.mp4",
+    "dl": "1UCPTEeuulvj8xeLl9ekbVlNBP5Tu1QSn",
+    "mb": 1.6
+   },
+   {
+    "id": "ES",
+    "f": "vertical",
+    "src": "videos/v3/v02-es-vertical.mp4",
+    "dl": "1kwmN6RFffW1xqxLGek_pLpHMIyYmYgxA",
+    "mb": 1.9
+   },
+   {
+    "id": "EN",
+    "f": "horizontal",
+    "src": "videos/v3/v02-en-horizontal.mp4",
+    "dl": "1WQlHmq0--uX3SVnPy17S5Tu-ARk-CGVa",
+    "mb": 1.1
+   },
+   {
+    "id": "EN",
+    "f": "vertical",
+    "src": "videos/v3/v02-en-vertical.mp4",
+    "dl": "1K7SB7LDpkEX8BZR0RsrTWKEa1PpMIYLr",
+    "mb": 1.3
+   }
+  ]
+ },
+ "CAT12": {
+  "para": "Directivos y responsables de archivo/operaciones de canales y productoras que ya digitalizaron su material.",
+  "idea": "Ya pagaste las cintas, los discos, el espacio y las horas de catalogar, pero lo que no se encuentra no existe: buscable, tu archivo pasa de depósito a material.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/v3/v03-es-horizontal.mp4",
+    "dl": "1bSpSBHaUnTKdZUy2OSJguicsLNFpbGhD",
+    "mb": 1.2
+   },
+   {
+    "id": "ES",
+    "f": "vertical",
+    "src": "videos/v3/v03-es-vertical.mp4",
+    "dl": "1cJ50j2IaJF03dRihh4dnW8HaQcOZCmxY",
+    "mb": 1.3
+   },
+   {
+    "id": "EN",
+    "f": "horizontal",
+    "src": "videos/v3/v03-en-horizontal.mp4",
+    "dl": "1IqYZEZeWBgARkRcpK3HRQVeJxIrJrXnC",
+    "mb": 1.2
+   },
+   {
+    "id": "EN",
+    "f": "vertical",
+    "src": "videos/v3/v03-en-vertical.mp4",
+    "dl": "1pey7pb5mXjN4DN44bpeoG4Ow5Q6U4ENy",
+    "mb": 1.4
+   }
+  ]
+ },
+ "CAT13": {
+  "para": "Responsables de TI, archivo y operaciones de canales y productoras que ya tienen un sistema de archivo (incluso con cintas).",
+  "idea": "No hace falta cambiar de sistema: ViDeus Catalog se conecta por API al que ya tenés y trabaja sobre copias livianas, sin migrar ni duplicar nada.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/v3/v04-es-horizontal.mp4",
+    "dl": "1uPiNEHfYPjyXDFDosohqnwM4kNuMQrb8",
+    "mb": 1.2
+   },
+   {
+    "id": "ES",
+    "f": "vertical",
+    "src": "videos/v3/v04-es-vertical.mp4",
+    "dl": "1uTp2zBwunRH1VjxM9AsKqwk7dTx9uY00",
+    "mb": 1.5
+   },
+   {
+    "id": "EN",
+    "f": "horizontal",
+    "src": "videos/v3/v04-en-horizontal.mp4",
+    "dl": "1_tXtRRnRmubs-GZzPILPi7sc1Cr95kiM",
+    "mb": 1.3
+   },
+   {
+    "id": "EN",
+    "f": "vertical",
+    "src": "videos/v3/v04-en-vertical.mp4",
+    "dl": "1ctJPlpn-L7QOhdl4VhOIf0k_zFCmFSXj",
+    "mb": 1.5
+   }
+  ]
+ },
+ "CAT14": {
+  "para": "Productores de contenido, canales, productoras, equipos de redes y creativos con mucho material guardado.",
+  "idea": "El contenido de mañana ya está grabado en tu archivo; ViDeus Catalog te devuelve los momentos con su minuto exacto, listos para contar algo nuevo.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/v3/filo-materia-prima-es-horizontal.mp4",
+    "dl": "1YoczSGNElm-m0QrogX94ytqx1Y7dmKAk",
+    "mb": 1.2
+   },
+   {
+    "id": "ES",
+    "f": "vertical",
+    "src": "videos/v3/filo-materia-prima-es-vertical.mp4",
+    "dl": "1YuFucerM9rdbqCd5t3BhkqGOpw8TtBKM",
+    "mb": 1.4
+   },
+   {
+    "id": "EN",
+    "f": "horizontal",
+    "src": "videos/v3/filo-materia-prima-en-horizontal.mp4",
+    "dl": "1h5LLrlsZteIYps68iXFU-8YNl8ciyE_J",
+    "mb": 1.2
+   },
+   {
+    "id": "EN",
+    "f": "vertical",
+    "src": "videos/v3/filo-materia-prima-en-vertical.mp4",
+    "dl": "19qeTcEzI379bYj8m79yutB3emQwYBtBi",
+    "mb": 1.5
+   }
+  ]
+ },
+ "CAT15": {
+  "para": "Directivos, productores y responsables de archivo de canales, productoras y medios.",
+  "idea": "Todo lo que grabaste sigue ahí y ya está pagado; con ViDeus Catalog cada hora se vuelve buscable y pasa de pasado a material para lo que viene.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/v3/filo-sigue-ahi-es-horizontal.mp4",
+    "dl": "11wFbnaZP2IxrY56-phSasarPHNWe7yFK",
+    "mb": 1.1
+   },
+   {
+    "id": "ES",
+    "f": "vertical",
+    "src": "videos/v3/filo-sigue-ahi-es-vertical.mp4",
+    "dl": "1T1p-mY4cYy3uNOGcp7HfqbXJudh84o5W",
+    "mb": 1.3
+   },
+   {
+    "id": "EN",
+    "f": "horizontal",
+    "src": "videos/v3/filo-sigue-ahi-en-horizontal.mp4",
+    "dl": "1FdnHYsgZXwseJKy7AMx-BWv8Hbst30N2",
+    "mb": 1.2
+   },
+   {
+    "id": "EN",
+    "f": "vertical",
+    "src": "videos/v3/filo-sigue-ahi-en-vertical.mp4",
+    "dl": "16cfhQSwMkeZ4KKvg8REwBEAxsRrZ7V4n",
+    "mb": 1.4
+   }
+  ]
+ },
+ "CAT16": {
+  "para": "Canales de TV, productoras o archivos institucionales con años de material y conocimiento concentrado en pocas personas (jefes de archivo, directores de operaciones o de contenidos).",
+  "idea": "Lo que sabe la persona que se acuerda de todo en un canal se pierde cuando se jubila; con ViDeus Catalog ese conocimiento queda en el archivo y cualquiera del equipo puede preguntarlo.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/v3/filo-colega-es-horizontal.mp4",
+    "dl": "15brwmlgXHdHZz78BvlsKiMXaWvAFB1TV",
+    "mb": 1.4
+   },
+   {
+    "id": "ES",
+    "f": "vertical",
+    "src": "videos/v3/filo-colega-es-vertical.mp4",
+    "dl": "1ckLkVHISDa5vo6g8fiUDV1HitSttRABZ",
+    "mb": 1.5
+   },
+   {
+    "id": "EN",
+    "f": "horizontal",
+    "src": "videos/v3/filo-colega-en-horizontal.mp4",
+    "dl": "1qyNjxBIV5_cIkkx6L_cUOiqaoOiU97rs",
+    "mb": 1.3
+   },
+   {
+    "id": "EN",
+    "f": "vertical",
+    "src": "videos/v3/filo-colega-en-vertical.mp4",
+    "dl": "1FKXzzLTppEwYE9vB2CjQF-j6HJT4VMks",
+    "mb": 1.4
+   }
+  ]
+ },
+ "CAT17": {
+  "para": "Responsables técnicos o de operaciones (jefes de sistemas, de archivo, de ingeniería) de canales o instituciones que ya tienen un sistema de video y temen una migración o perder control.",
+  "idea": "ViDeus Catalog se suma al sistema y a los usuarios que el equipo ya tiene: no reemplaza nada, solo agrega la posibilidad de preguntarle al archivo.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/v3/sumamos-es-horizontal.mp4",
+    "dl": "1ZE--KcjkzfnL56Ydotyw4Rb5Ac0FBBGh",
+    "mb": 1.9
+   },
+   {
+    "id": "ES",
+    "f": "vertical",
+    "src": "videos/v3/sumamos-es-vertical.mp4",
+    "dl": "1_nT6Wwej3_IEcI8cEF3kDdarXoQ3hlzF",
+    "mb": 2.2
+   },
+   {
+    "id": "EN",
+    "f": "horizontal",
+    "src": "videos/v3/sumamos-en-horizontal.mp4",
+    "dl": "1SQRGCpfoeUFsiGAfktOOsAOgXTdYSIYf",
+    "mb": 1.4
+   },
+   {
+    "id": "EN",
+    "f": "vertical",
+    "src": "videos/v3/sumamos-en-vertical.mp4",
+    "dl": "18jdk5FtXL9S5Xbu_hI8vFoX8jIPsAMk_",
+    "mb": 1.6
+   }
+  ],
+  "mbReh": 15.1
+ },
+ "CAT18": {
+  "para": "Gente del archivo, documentalistas, productores y directivos que vienen de buscar con metadatos y palabras clave.",
+  "idea": "Durante décadas nos adaptamos a cómo piensan las máquinas (palabras clave, comillas, nombres de archivo); ahora se le pregunta al archivo en lenguaje normal, como a un colega.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/v3/filo-buscar-preguntar-es-horizontal.mp4",
+    "dl": "12AywJL-tMCpzxaur_Gd9QAdIk5PxY30g",
+    "mb": 1.4
+   },
+   {
+    "id": "ES",
+    "f": "vertical",
+    "src": "videos/v3/filo-buscar-preguntar-es-vertical.mp4",
+    "dl": "1Dj6XU0JlvgruQBL2cuixsd6yW0NpmR41",
+    "mb": 1.5
+   },
+   {
+    "id": "EN",
+    "f": "horizontal",
+    "src": "videos/v3/filo-buscar-preguntar-en-horizontal.mp4",
+    "dl": "1HYSJ0xKKe6zUbob-4ECMpIuGZ5AhdqP7",
+    "mb": 1.2
+   },
+   {
+    "id": "EN",
+    "f": "vertical",
+    "src": "videos/v3/filo-buscar-preguntar-en-vertical.mp4",
+    "dl": "12gQf0sMaqcHIzKvKhZO5uvfsdtmDhS0P",
+    "mb": 1.3
+   }
+  ]
+ },
+ "CAT19": {
+  "para": "Canales chicos o medianos, productoras, instituciones con presupuesto ajustado y archivos grandes; quien decide la compra.",
+  "idea": "No hace falta comprar la versión más grande para empezar: hay versiones económicas y el software es el mismo cuando el archivo crece.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/frases/frase9-es-horizontal.mp4",
+    "dl": "17lAwKa9a9hu8mzBV1BLCa3TjwkEjvST0",
+    "mb": 0.7
+   },
+   {
+    "id": "ES",
+    "f": "vertical",
+    "src": "videos/frases/frase9-es-vertical.mp4",
+    "dl": "1jxMr3GcbqEuvwfpN1sF578WONjlq4blc",
+    "mb": 0.8
+   },
+   {
+    "id": "EN",
+    "f": "horizontal",
+    "src": "videos/frases/frase9-en-horizontal.mp4",
+    "dl": "1KiVQbKuBeFzg5Iam0NnQ4Ak4zPz4v1gr",
+    "mb": 0.7
+   },
+   {
+    "id": "EN",
+    "f": "vertical",
+    "src": "videos/frases/frase9-en-vertical.mp4",
+    "dl": "1ZsGQbPIZilH7Pi5nqgIl9hxRtkcWc-pK",
+    "mb": 0.7
+   }
+  ]
+ },
+ "CAT20": {
+  "para": "Documentalistas, periodistas, productores y archivistas que pierden tiempo adivinando palabras clave.",
+  "idea": "ViDeus Catalog busca por significado, no por la palabra exacta: se pide con las propias palabras y llega a los videos aunque nadie haya escrito esa frase.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/frases/frase6-es-horizontal.mp4",
+    "dl": "1NJrdAkIFU3tZRG91JzYo--6-nygEpCo_",
+    "mb": 0.8
+   },
+   {
+    "id": "ES",
+    "f": "vertical",
+    "src": "videos/frases/frase6-es-vertical.mp4",
+    "dl": "1vXILMOdNHmM-V-QzyZq-IjSXJVyDBucN",
+    "mb": 0.9
+   }
+  ]
+ },
+ "CAT21": {
+  "para": "Canales de noticias, productores, periodistas y archivistas de TV que trabajan con zócalos, placas y gráficos.",
+  "idea": "ViDeus Catalog también lee lo que aparece en pantalla (el zócalo), así que lo que se mostró y nadie dijo en voz alta también se puede encontrar.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/frases/frase3-es-horizontal.mp4",
+    "dl": "1cAtb7yegkQAAXClrLOMZlbav5C7SA_Cl",
+    "mb": 0.9
+   },
+   {
+    "id": "ES",
+    "f": "vertical",
+    "src": "videos/frases/frase3-es-vertical.mp4",
+    "dl": "1SnlULTjQuwDa6pBv3TmxDCLkhc8UHJag",
+    "mb": 1.0
+   }
+  ]
+ },
+ "CAT22": {
+  "para": "Responsables de archivo, legales, seguridad o dirección de canales y productoras que manejan material sensible o con derechos.",
+  "idea": "Se puede abrir el archivo a todo el equipo sin exponer lo delicado: se marca el material como confidencial o con derechos y solo lo ven los usuarios que corresponde.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/frases/frase8-es-horizontal.mp4",
+    "dl": "1AXXEVcvaizAv1GZgE7tEFgRSiXCxh5p1",
+    "mb": 0.8
+   },
+   {
+    "id": "ES",
+    "f": "vertical",
+    "src": "videos/frases/frase8-es-vertical.mp4",
+    "dl": "1u_whSgw7tzuqf1En00vQSQqXsy6VToV9",
+    "mb": 0.8
+   },
+   {
+    "id": "EN",
+    "f": "horizontal",
+    "src": "videos/frases/frase8-en-horizontal.mp4",
+    "dl": "1wImiKOd-KWwPTy1f58IT9bAswNWppzdM",
+    "mb": 0.8
+   },
+   {
+    "id": "EN",
+    "f": "vertical",
+    "src": "videos/frases/frase8-en-vertical.mp4",
+    "dl": "1hDwWMEFqQNgNn-pxyiX2xb6D_hphaV2D",
+    "mb": 0.9
+   }
+  ]
+ },
+ "CAT23": {
+  "para": "Jefes de seguridad, de sistemas, de archivo o legales de canales, productoras e instituciones preocupados por filtraciones.",
+  "idea": "Cuando un clip sale de la empresa y nadie sabe quién fue, el registro de ViDeus Catalog muestra qué usuario, con qué herramienta, qué descargó, qué día y desde qué computadora.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/frases/frase7-es-horizontal.mp4",
+    "dl": "1PQj5fdrLN_wNHxU71YC-CNaQeBAitKGl",
+    "mb": 0.8
+   },
+   {
+    "id": "ES",
+    "f": "vertical",
+    "src": "videos/frases/frase7-es-vertical.mp4",
+    "dl": "11tkgOW3brdsogIS5JhtRjyuM43JpKAuw",
+    "mb": 0.8
+   }
+  ]
+ },
+ "CAT24": {
+  "para": "Responsables de archivo, documentalistas y productoras con mucho material nuevo que se acumula sin catalogar.",
+  "idea": "Catalogar a mano es lo peor después de grabar; con ViDeus Catalog se suben videos, audios y documentos y el sistema los cataloga solo (y avisa si hay algo repetido).",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/frases/frase2-es-horizontal.mp4",
+    "dl": "10OblJc2zFaNg0H5BRBwLiqgl5fre0vW0",
+    "mb": 1.0
+   },
+   {
+    "id": "ES",
+    "f": "vertical",
+    "src": "videos/frases/frase2-es-vertical.mp4",
+    "dl": "1FqRt1re69YJLxjQSXcpBl0ULAeTo5eB7",
+    "mb": 1.0
+   },
+   {
+    "id": "EN",
+    "f": "horizontal",
+    "src": "videos/frases/frase2-en-horizontal.mp4",
+    "dl": "1sx7Ao1jWaCqbj81WwmKuSV86emq1wAsH",
+    "mb": 1.1
+   },
+   {
+    "id": "EN",
+    "f": "vertical",
+    "src": "videos/frases/frase2-en-vertical.mp4",
+    "dl": "1ObH7eyaSOEs3SzO5nwsJwdR2QTLV7ntK",
+    "mb": 1.2
+   }
+  ],
+  "mbReh": 10.2
+ },
+ "CAT25": {
+  "para": "Canales o instituciones con archivos grandes (miles de horas) y poca documentación; jefes de archivo o de contenidos.",
+  "idea": "En un archivo enorme, cada video llega con su descripción, resumen y etiqueta escritos solos, así que se sabe de qué trata sin abrirlo.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/frases/frase4-es-horizontal.mp4",
+    "dl": "1LQpivjNf6TjKSAw7unVb48-rEVNP8hHn",
+    "mb": 0.9
+   },
+   {
+    "id": "ES",
+    "f": "vertical",
+    "src": "videos/frases/frase4-es-vertical.mp4",
+    "dl": "1Dt_NrvczTEjQRyK0Ar83Pf2BYNjvg3Gq",
+    "mb": 1.0
+   },
+   {
+    "id": "EN",
+    "f": "horizontal",
+    "src": "videos/frases/frase4-en-horizontal.mp4",
+    "dl": "1B2KQK-3XLy6d9KbG4W-jnATcv-aESLF3",
+    "mb": 1.0
+   },
+   {
+    "id": "EN",
+    "f": "vertical",
+    "src": "videos/frases/frase4-en-vertical.mp4",
+    "dl": "17_5PsalyUmbtSP2Td_6AnO5__keb_6FG",
+    "mb": 1.0
+   }
+  ]
+ },
+ "CAT26": {
+  "para": "Equipos de redacción, producción y edición de canales o productoras; jefes de operaciones.",
+  "idea": "Todo el equipo (edición, investigación, producción) entra al mismo archivo desde una pestaña del navegador, sin perseguir quién tiene el video.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/frases/frase1-es-horizontal.mp4",
+    "dl": "1bBxF35i0iL_PNpc4AnbNHHvyQAjLxQxW",
+    "mb": 0.9
+   },
+   {
+    "id": "ES",
+    "f": "vertical",
+    "src": "videos/frases/frase1-es-vertical.mp4",
+    "dl": "1Ve-qKRcxMAIvchB2KvR4yI7sNqCx7PTd",
+    "mb": 0.9
+   }
+  ]
+ },
+ "CAT27": {
+  "para": "Documentalistas, periodistas, productores de documentales o de archivo político/histórico.",
+  "idea": "El sistema detecta quién habla en cada video; se le pone nombre una sola vez a esa voz y queda catalogada en todos los videos donde aparece.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/frases/frase5-es-horizontal.mp4",
+    "dl": "1I512vH3PSSrCx-vDOhxsxWBouGCjTfjU",
+    "mb": 0.8
+   },
+   {
+    "id": "ES",
+    "f": "vertical",
+    "src": "videos/frases/frase5-es-vertical.mp4",
+    "dl": "1udxsbVRPMg5p--aGeux2MNIRX-O9FsxB",
+    "mb": 0.9
+   },
+   {
+    "id": "EN",
+    "f": "horizontal",
+    "src": "videos/frases/frase5-en-horizontal.mp4",
+    "dl": "19EQq-HDrJdvbdiTWhsfHQ7KMpSyctZeL",
+    "mb": 0.9
+   },
+   {
+    "id": "EN",
+    "f": "vertical",
+    "src": "videos/frases/frase5-en-vertical.mp4",
+    "dl": "15J6MwyFcOeQlbBCT30zWIfxzMKgbjDBe",
+    "mb": 0.9
+   }
+  ]
+ },
+ "CAT28": {
+  "para": "Canales, archivos históricos y dueños de material que podrían licenciar o vender fragmentos (direcciones comerciales o de archivo).",
+  "idea": "El archivo que duerme guardado se puede mostrar en una web con copias livianas marcadas con agua y convertirse en material que se vende por fragmentos.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/frases/frase10-es-horizontal.mp4",
+    "dl": "1Jd0i_CnRBXn3VLP0LDqZuokqOBM7sRjJ",
+    "mb": 0.7
+   },
+   {
+    "id": "ES",
+    "f": "vertical",
+    "src": "videos/frases/frase10-es-vertical.mp4",
+    "dl": "1c6bM_AX2Wm7vvGbDCIT9SQiipjufobij",
+    "mb": 0.8
+   }
+  ]
+ },
+ "CAT29": {
+  "para": "Estudios de abogados, áreas legales de empresas o de medios, agencias de comunicación de crisis que trabajan con archivo de TV.",
+  "idea": "Un estudio jurídico puede pedirle al archivo todo lo que se dijo de su cliente en televisión y recibir las menciones ordenadas por riesgo, cada una con su clip para revisar antes del juicio.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/v3/abogados-es-horizontal.mp4",
+    "dl": "102mjsqUMIGy5ZeQ54V4x42H8oQrxGilP",
+    "mb": 1.0
+   },
+   {
+    "id": "ES",
+    "f": "vertical",
+    "src": "videos/v3/abogados-es-vertical.mp4",
+    "dl": "152IPKCczcwQwpC9KLtoATNomXz3pqQxZ",
+    "mb": 1.1
+   },
+   {
+    "id": "EN",
+    "f": "horizontal",
+    "src": "videos/v3/abogados-en-horizontal.mp4",
+    "dl": "1LDoslyynWVyORhTPbJrULF0Mt2cpYWXW",
+    "mb": 1.0
+   },
+   {
+    "id": "EN",
+    "f": "vertical",
+    "src": "videos/v3/abogados-en-vertical.mp4",
+    "dl": "1WyVbDcfFWCD6cI9P2hiFpE6b9_QNugjP",
+    "mb": 1.1
+   }
+  ]
+ },
+ "CAT30": {
+  "para": "Canales de TV y radio, archivos audiovisuales, productoras con área de atención a la audiencia; público general y decisores sensibles a historias humanas.",
+  "idea": "Un pedido imposible (encontrar a la abuela que salió en el noticiero en 1998, sin fecha ni nombre de archivo) se resuelve en minutos con solo preguntarle al archivo.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/v3/abuela-es-horizontal.mp4",
+    "dl": "1prvzsxax7NFwSafanP91Y5ZjokxSuq6n",
+    "mb": 1.4
+   },
+   {
+    "id": "ES",
+    "f": "vertical",
+    "src": "videos/v3/abuela-es-vertical.mp4",
+    "dl": "1_Ds1HaYEUaIUFqsCJuxsRaLaDqEpgEOA",
+    "mb": 1.6
+   },
+   {
+    "id": "EN",
+    "f": "horizontal",
+    "src": "videos/v3/abuela-en-horizontal.mp4",
+    "dl": "1gRrPWjW7HqHSGjqk5B59OSILuvOMJ7-o",
+    "mb": 1.3
+   },
+   {
+    "id": "EN",
+    "f": "vertical",
+    "src": "videos/v3/abuela-en-vertical.mp4",
+    "dl": "1E_Bn0SMJZrtZM_0RNOr-ewM5w6-sbzsI",
+    "mb": 1.5
+   }
+  ]
+ },
+ "CAT31": {
+  "para": "Rectores, decanos y directivos de universidades e instituciones educativas con archivo grabado.",
+  "idea": "Todo lo que tu universidad grabó puede ser una biblioteca que estudiantes consultan por pregunta, y eso le da más valor a la institución.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/v3/universidad-es-horizontal.mp4",
+    "dl": "1CGnU4slbEzz6NkXFcJZ0_PJEwjvRPdbW",
+    "mb": 1.6
+   },
+   {
+    "id": "ES",
+    "f": "vertical",
+    "src": "videos/v3/universidad-es-vertical.mp4",
+    "dl": "12ea796hVUlEqlAenkKkedPvjfzRDbJfv",
+    "mb": 1.8
+   },
+   {
+    "id": "EN",
+    "f": "horizontal",
+    "src": "videos/v3/universidad-en-horizontal.mp4",
+    "dl": "17XiSnaR4pTjgJHheWv56o5WX-bGMdaOO",
+    "mb": 1.5
+   },
+   {
+    "id": "EN",
+    "f": "vertical",
+    "src": "videos/v3/universidad-en-vertical.mp4",
+    "dl": "1r9DCwmEqwpulT3af2p9O3olbs49tgEbh",
+    "mb": 1.6
+   }
+  ]
+ },
+ "CAT32": {
+  "para": "Productoras, canales y medios con archivo grande que necesitan sacar contenido para redes o promoción.",
+  "idea": "Con el archivo ya grabado, una urgencia de contenido («tres reels antes de las seis») se resuelve en minutos y se puede repetir todos los días.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/v3/reels-es-horizontal.mp4",
+    "dl": "1_pA237jNLVovJEECuf0djF2p2Nr_hO-8",
+    "mb": 1.5
+   },
+   {
+    "id": "ES",
+    "f": "vertical",
+    "src": "videos/v3/reels-es-vertical.mp4",
+    "dl": "1SP6xEEAgyjcWs5keBG_YHPHDQD-LJzD2",
+    "mb": 1.8
+   },
+   {
+    "id": "EN",
+    "f": "horizontal",
+    "src": "videos/v3/reels-en-horizontal.mp4",
+    "dl": "1kfUL7bfWblQ8bzIUaEP-AobIh0ujjR3o",
+    "mb": 1.5
+   },
+   {
+    "id": "EN",
+    "f": "vertical",
+    "src": "videos/v3/reels-en-vertical.mp4",
+    "dl": "1MMSzZaltlboibBYVIbM4HHmdlTeEqQ-9",
+    "mb": 1.8
+   }
+  ]
+ },
+ "CAT33": {
+  "para": "Canales de TV, productoras, áreas de archivo y edición de medios.",
+  "idea": "Lo que antes llevaba meses de visionado para un homenaje, ahora es una pregunta al archivo.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/v3/despedida-es-horizontal.mp4",
+    "dl": "15qkTau4bVN6CUiwfkjfQ7NdYVh_mBVvU",
+    "mb": 1.4
+   },
+   {
+    "id": "ES",
+    "f": "vertical",
+    "src": "videos/v3/despedida-es-vertical.mp4",
+    "dl": "178XhbGgRoK8o2knI7PFaU2cAfBK3rp31",
+    "mb": 1.6
+   },
+   {
+    "id": "EN",
+    "f": "horizontal",
+    "src": "videos/v3/despedida-en-horizontal.mp4",
+    "dl": "1nbKJMOfIBkvf3NznZBKzc2TQFxtyzl7M",
+    "mb": 1.2
+   },
+   {
+    "id": "EN",
+    "f": "vertical",
+    "src": "videos/v3/despedida-en-vertical.mp4",
+    "dl": "1pKUpzats1n0L5NDeXX5-AD72WYSHErL1",
+    "mb": 1.4
+   }
+  ]
+ },
+ "CAT34": {
+  "para": "Redacciones periodísticas, medios políticos, legislaturas y áreas de comunicación institucional.",
+  "idea": "Si alguien niega lo que dijo, tu archivo tiene la frase exacta, quién la dijo y en qué segundo.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/v3/contradiccion-es-horizontal.mp4",
+    "dl": "162fIBrQWHXl9F8sdVwoxbu9auYYuNdYz",
+    "mb": 0.9
+   },
+   {
+    "id": "ES",
+    "f": "vertical",
+    "src": "videos/v3/contradiccion-es-vertical.mp4",
+    "dl": "17dGPPlao8L1dYKr1OKzX0KXBvSUs0D7F",
+    "mb": 1.1
+   },
+   {
+    "id": "EN",
+    "f": "horizontal",
+    "src": "videos/v3/contradiccion-en-horizontal.mp4",
+    "dl": "1NrrA_jo8fAjAjfEj1J9upUyiKIZil3Xj",
+    "mb": 0.8
+   },
+   {
+    "id": "EN",
+    "f": "vertical",
+    "src": "videos/v3/contradiccion-en-vertical.mp4",
+    "dl": "1twpdntSSKoIDbvmscUyAETWzJDHSW-NM",
+    "mb": 1.0
+   }
+  ]
+ },
+ "CAT35": {
+  "para": "Legislaturas, concejos, congresos y áreas de transparencia/acceso a la información pública.",
+  "idea": "Un pedido de acceso a la información que llevaba semanas se responde en una tarde, con cada palabra del recinto a mano.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/v3/camara-es-horizontal.mp4",
+    "dl": "1KTSEaAW8jMgQJM0e3KDxODV_yEboGOWh",
+    "mb": 1.5
+   },
+   {
+    "id": "ES",
+    "f": "vertical",
+    "src": "videos/v3/camara-es-vertical.mp4",
+    "dl": "1A0NRd2jSRwFLfm4tI5zz5xsXwmppn-uZ",
+    "mb": 1.7
+   },
+   {
+    "id": "EN",
+    "f": "horizontal",
+    "src": "videos/v3/camara-en-horizontal.mp4",
+    "dl": "1ya-4HCKYrk6zD4q_dpgSY5i87CQMLc1V",
+    "mb": 1.6
+   },
+   {
+    "id": "EN",
+    "f": "vertical",
+    "src": "videos/v3/camara-en-vertical.mp4",
+    "dl": "1GY-V0TpGQ_kMttzKYyHjp8IDuBaOY0r6",
+    "mb": 1.8
+   }
+  ]
+ },
+ "CAT36": {
+  "para": "Redacciones de noticias y periodistas parlamentarios/políticos; también medios con archivo de sesiones.",
+  "idea": "Con el cierre a 20 minutos, la redacción verifica lo que dijo una diputada y la nota sale a tiempo y chequeada.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/v3/congreso-es-horizontal.mp4",
+    "dl": "13ao15-UMwei7tiC1KJBH8r_JgSZBWdSl",
+    "mb": 0.9
+   },
+   {
+    "id": "ES",
+    "f": "vertical",
+    "src": "videos/v3/congreso-es-vertical.mp4",
+    "dl": "108Ppj8xsmDl6Rwr_R0-QzdluAmPKM8RY",
+    "mb": 1.1
+   },
+   {
+    "id": "EN",
+    "f": "horizontal",
+    "src": "videos/v3/congreso-en-horizontal.mp4",
+    "dl": "1-h5Y_P9Npm-9PTK-lirEfs90hc6vLafS",
+    "mb": 0.8
+   },
+   {
+    "id": "EN",
+    "f": "vertical",
+    "src": "videos/v3/congreso-en-vertical.mp4",
+    "dl": "1D1c3TuucYgey5QFvEwZWvcQoWvozEjvv",
+    "mb": 0.9
+   }
+  ]
+ },
+ "CAT37": {
+  "para": "Medios de TV/radio, áreas legales y de comunicación de medios y empresas expuestas a difamación; productoras con archivo de programas.",
+  "idea": "Ante una acusación grave, el archivo te dice quién la dijo, dónde, cuándo y te da la prueba al segundo, con cara y voz.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/v3/difamacion-es-horizontal.mp4",
+    "dl": "1W2sfERe3ItfzPEB47cQ2Xs3thHQsGCew",
+    "mb": 0.8
+   },
+   {
+    "id": "ES",
+    "f": "vertical",
+    "src": "videos/v3/difamacion-es-vertical.mp4",
+    "dl": "1M-jE6R1qwI6dHi-gf2BojnqxUUzU-s8H",
+    "mb": 1.0
+   },
+   {
+    "id": "EN",
+    "f": "horizontal",
+    "src": "videos/v3/difamacion-en-horizontal.mp4",
+    "dl": "1-StvTAaTg1TBxEUz2YyQc_LpwKSTj6OK",
+    "mb": 0.8
+   },
+   {
+    "id": "EN",
+    "f": "vertical",
+    "src": "videos/v3/difamacion-en-vertical.mp4",
+    "dl": "1fSzey3y7x_6pQeRTsWyuYg8rxlDRLJLH",
+    "mb": 0.9
+   }
+  ],
+  "mbReh": 6.4
+ },
+ "CAT38": {
+  "para": "Medios, equipos de investigación y verificación, productoras de contenido con archivo de programas.",
+  "idea": "Cuando una frase se vuelve tendencia, tu archivo sabe quién la dijo primero y cuántas veces salió al aire.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/v3/primero-es-horizontal.mp4",
+    "dl": "1EPpP668xQQo9wTtjDl6XHmN3o5fvflWr",
+    "mb": 1.1
+   },
+   {
+    "id": "ES",
+    "f": "vertical",
+    "src": "videos/v3/primero-es-vertical.mp4",
+    "dl": "1bq-vYyiHpCtcOdv3teymttfYl6xPXwEg",
+    "mb": 1.1
+   },
+   {
+    "id": "EN",
+    "f": "horizontal",
+    "src": "videos/v3/primero-en-horizontal.mp4",
+    "dl": "1F3bxQJaezMxDdxAjontTQfvuQ5LxHQ2f",
+    "mb": 1.0
+   },
+   {
+    "id": "EN",
+    "f": "vertical",
+    "src": "videos/v3/primero-en-vertical.mp4",
+    "dl": "1Y68IWsVX4-NwdbzObdwD4pp7GM0d3cuQ",
+    "mb": 1.1
+   }
+  ]
+ },
+ "CAT39": {
+  "para": "Noticieros, canales de TV, productoras y áreas de archivo de medios.",
+  "idea": "Cuando muere o se retira una figura, el homenaje de las ocho sale a tiempo con sus mejores momentos a un minuto exacto.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/v3/leyenda-es-horizontal.mp4",
+    "dl": "1mxdCchNWBiFkqJTSU9U2wE5-3_XoDeHy",
+    "mb": 1.2
+   },
+   {
+    "id": "ES",
+    "f": "vertical",
+    "src": "videos/v3/leyenda-es-vertical.mp4",
+    "dl": "1qAokPy5-ZYJoO0nJBW9F4oAjCQFdtBWU",
+    "mb": 1.3
+   },
+   {
+    "id": "EN",
+    "f": "horizontal",
+    "src": "videos/v3/leyenda-en-horizontal.mp4",
+    "dl": "1cCBQTM113F4dwCbdiyBf95CYAxIakts_",
+    "mb": 1.2
+   },
+   {
+    "id": "EN",
+    "f": "vertical",
+    "src": "videos/v3/leyenda-en-vertical.mp4",
+    "dl": "1g3S0CgjInLqfwhNcCUmMCTU6pZ_1S-ZT",
+    "mb": 1.3
+   }
+  ]
+ },
+ "CAT40": {
+  "para": "Clubes deportivos, ligas, canales deportivos y productoras de deportes con archivo histórico.",
+  "idea": "El centenario del club se arma en días y no en meses, con todos los goles del ídolo y sus entrevistas a un minuto exacto.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/v3/club-es-horizontal.mp4",
+    "dl": "1K_bFkCTYqGcKg8gQXIH3hi9ZMQuAq20o",
+    "mb": 1.0
+   },
+   {
+    "id": "ES",
+    "f": "vertical",
+    "src": "videos/v3/club-es-vertical.mp4",
+    "dl": "1CC2EptKQNrV8sqkuupFegf7ApTphM0nr",
+    "mb": 1.1
+   },
+   {
+    "id": "EN",
+    "f": "horizontal",
+    "src": "videos/v3/club-en-horizontal.mp4",
+    "dl": "17E0WMuo0pjZVlT2IJzYxT-lvvoRojjhY",
+    "mb": 1.0
+   },
+   {
+    "id": "EN",
+    "f": "vertical",
+    "src": "videos/v3/club-en-vertical.mp4",
+    "dl": "1isqimqq0Xm8mR54mT9wDyXaq97jZElPs",
+    "mb": 1.1
+   }
+  ]
+ },
+ "CAT41": {
+  "para": "Documentalistas, productoras audiovisuales, equipos de investigación y archivos históricos.",
+  "idea": "Lo que a un documental le llevaba semanas de pedir y mirar material, se resuelve con una pregunta al archivo, y el equipo pasa a contar historias.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/v3/documental-es-horizontal.mp4",
+    "dl": "1esq4FAqBEbbW-xRWHyQ-kGLnkQJ67w_z",
+    "mb": 1.1
+   },
+   {
+    "id": "ES",
+    "f": "vertical",
+    "src": "videos/v3/documental-es-vertical.mp4",
+    "dl": "1H3ub2HS6ukzPRRIVaM-Gg25UzjQvLheh",
+    "mb": 1.2
+   },
+   {
+    "id": "EN",
+    "f": "horizontal",
+    "src": "videos/v3/documental-en-horizontal.mp4",
+    "dl": "1jHcBPaNKdhN8IB6RzZ2o_S4RhOroYVVu",
+    "mb": 1.1
+   },
+   {
+    "id": "EN",
+    "f": "vertical",
+    "src": "videos/v3/documental-en-vertical.mp4",
+    "dl": "16jCEXbsKqRc7_G7H7RtoFJ5lDCqICeHG",
+    "mb": 1.2
+   }
+  ]
+ },
+ "CAT42": {
+  "para": "Consultoras de comunicación, agencias de PR y áreas de comunicación corporativa que monitorean medios.",
+  "idea": "El informe de menciones de una marca que llevaba semanas ahora es una conversación con el archivo.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/v3/comunicacion-es-horizontal.mp4",
+    "dl": "1vIvqa9QIj60m5dciZAV7ZRuBcXWGWY2z",
+    "mb": 0.8
+   },
+   {
+    "id": "ES",
+    "f": "vertical",
+    "src": "videos/v3/comunicacion-es-vertical.mp4",
+    "dl": "1OtdYKUJe14WCaKa7kdet-x4H5kSIHcgF",
+    "mb": 1.0
+   },
+   {
+    "id": "EN",
+    "f": "horizontal",
+    "src": "videos/v3/comunicacion-en-horizontal.mp4",
+    "dl": "173Co7ZcZ4zn7ZheUtGjgJ2V64HA7rT9V",
+    "mb": 0.8
+   },
+   {
+    "id": "EN",
+    "f": "vertical",
+    "src": "videos/v3/comunicacion-en-vertical.mp4",
+    "dl": "17qjU_tBTnkqfsUrDvM0ED7PjrCsVIouk",
+    "mb": 1.0
+   }
+  ]
+ },
+ "CAT43": {
+  "para": "Agencias de noticias, archivos audiovisuales comerciales y licenciadores de material.",
+  "idea": "Lo que antes se perdía por no encontrarlo, ahora se vende: clips encontrados en minutos, listos para licenciar.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/v3/agencia-es-horizontal.mp4",
+    "dl": "1VZ_dsLVKkdDLSmCptBMiAStr4iqLNmZD",
+    "mb": 1.1
+   },
+   {
+    "id": "ES",
+    "f": "vertical",
+    "src": "videos/v3/agencia-es-vertical.mp4",
+    "dl": "1Alyf92WZ1tCHzGErkiclkdL_KvY-tAyu",
+    "mb": 1.2
+   },
+   {
+    "id": "EN",
+    "f": "horizontal",
+    "src": "videos/v3/agencia-en-horizontal.mp4",
+    "dl": "19OQ-ym8av8knhkwlwytuXP55iBZm1J56",
+    "mb": 1.1
+   },
+   {
+    "id": "EN",
+    "f": "vertical",
+    "src": "videos/v3/agencia-en-vertical.mp4",
+    "dl": "1_qLHHcR2b72m1e4lwPSnxzAPMVHGpb8d",
+    "mb": 1.2
+   }
+  ]
+ },
+ "CAT44": {
+  "para": "Canales, archivos y productoras con material en español y clientes, socios o investigadores del exterior.",
+  "idea": "Tu archivo en español se puede consultar en inglés, así deja de tener fronteras.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/v3/idioma-es-horizontal.mp4",
+    "dl": "1pwmMm9fB1x5idd3YiOphYrYcHYT0gWNJ",
+    "mb": 0.8
+   },
+   {
+    "id": "ES",
+    "f": "vertical",
+    "src": "videos/v3/idioma-es-vertical.mp4",
+    "dl": "1barN__yBJ9K8dp4H9RNpWXPBvw-WJ6Cf",
+    "mb": 0.9
+   },
+   {
+    "id": "EN",
+    "f": "horizontal",
+    "src": "videos/v3/idioma-en-horizontal.mp4",
+    "dl": "1egTUnDKtxVwpx9dBzLHRYh7R0DbG1n2C",
+    "mb": 0.8
+   },
+   {
+    "id": "EN",
+    "f": "vertical",
+    "src": "videos/v3/idioma-en-vertical.mp4",
+    "dl": "1Zh6DI7bQX1ks83kNdBNl6ORmscODJCGY",
+    "mb": 0.9
+   }
+  ]
+ },
+ "CAT45": {
+  "para": "Plataformas de streaming, productoras de series y equipos de marketing de contenidos.",
+  "idea": "Un catálogo deja de ser una lista de títulos y se vuelve una fuente de momentos: un tráiler se arma pidiendo escenas.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/v3/streaming-es-horizontal.mp4",
+    "dl": "1b07p88vzAtg_WHUg4Kft0VB_FSzVwsRE",
+    "mb": 1.0
+   },
+   {
+    "id": "ES",
+    "f": "vertical",
+    "src": "videos/v3/streaming-es-vertical.mp4",
+    "dl": "1lYd_4A6MOEDTuc1STsidDtn1jboFKhTX",
+    "mb": 1.1
+   },
+   {
+    "id": "EN",
+    "f": "horizontal",
+    "src": "videos/v3/streaming-en-horizontal.mp4",
+    "dl": "1e5jqZTcGQRydIV1YY1YLU8wqOtmDEd4x",
+    "mb": 1.0
+   },
+   {
+    "id": "EN",
+    "f": "vertical",
+    "src": "videos/v3/streaming-en-vertical.mp4",
+    "dl": "1KJNaWSEGLwQntBZmw9anhAp3iBxQJaY4",
+    "mb": 1.1
+   }
+  ]
+ },
+ "CAT46": {
+  "para": "Museos, filmotecas, cinematecas, archivos históricos y audiovisuales, bibliotecas con fondo audiovisual; directores o responsables de archivo e investigadores.",
+  "idea": "Un archivo histórico con décadas de imágenes deja de ser un depósito que solo entiende quien ya sabe dónde buscar: cualquiera pregunta con sus palabras y recibe cada escena, descrita, fechada y con su minuto exacto.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/v3/museo-es-horizontal.mp4",
+    "dl": "1hRLVERcXzXb1q4-zpNsazUA3zAhqUv5J",
+    "mb": 1.1
+   },
+   {
+    "id": "ES",
+    "f": "vertical",
+    "src": "videos/v3/museo-es-vertical.mp4",
+    "dl": "1S_pJh1eDZ_S2RUraxWVbrLNyvxx4NG0v",
+    "mb": 1.4
+   },
+   {
+    "id": "EN",
+    "f": "horizontal",
+    "src": "videos/v3/museo-en-horizontal.mp4",
+    "dl": "1T5Col2ZkfAcNEigfAkpC109MWUAjsYCA",
+    "mb": 1.1
+   },
+   {
+    "id": "EN",
+    "f": "vertical",
+    "src": "videos/v3/museo-en-vertical.mp4",
+    "dl": "1ynbLuzxhqBBBbIpk8NyKeXxV9qKdSAXz",
+    "mb": 1.4
+   }
+  ]
+ },
+ "CAT47": {
+  "para": "Empresas y organizaciones que graban reuniones, eventos, charlas, foros, capacitaciones y presentaciones: áreas de comunicación interna, capacitación, RR. HH., gerencias, universidades corporativas.",
+  "idea": "Todo lo que una empresa grabó (reuniones, capacitaciones, presentaciones) se vuelve consultable: alguien nuevo pregunta dónde explicó el director la estrategia y el archivo le da el video, el minuto y lo que se dijo, sin que nada salga de la empresa.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/v3/empresa-es-horizontal.mp4",
+    "dl": "1YurYlGBlvbl01ubZMHrwdEQB0nNn8DpD",
+    "mb": 1.0
+   },
+   {
+    "id": "ES",
+    "f": "vertical",
+    "src": "videos/v3/empresa-es-vertical.mp4",
+    "dl": "1HPYPKvRkIj-gkhvHl4Swiy0ymRb3Fcxp",
+    "mb": 1.2
+   },
+   {
+    "id": "EN",
+    "f": "horizontal",
+    "src": "videos/v3/empresa-en-horizontal.mp4",
+    "dl": "1mqu09uokuutsc_LmjIwXTB8GzG7aCki1",
+    "mb": 1.0
+   },
+   {
+    "id": "EN",
+    "f": "vertical",
+    "src": "videos/v3/empresa-en-vertical.mp4",
+    "dl": "1X4uJPke9Mc2y2A-YkAu3wsoumYwQXXNw",
+    "mb": 1.2
+   }
+  ]
+ },
+ "CAT48": {
+  "para": "Managers y representantes de artistas, productoras, herederos o fundaciones de figuras con larga trayectoria, equipos que gestionan la obra de una celebridad.",
+  "idea": "Sesenta años de programas, entrevistas, shows y películas de un artista dejan de ser un archivo dormido: el manager le pide al archivo «sus mejores momentos de humor» y aparecen de todas las décadas, con minuto exacto y listos para recortar.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/v3/famoso-es-horizontal.mp4",
+    "dl": "1ZMntMC4QOgHJfQ57SiYPfsCQTopnF84Y",
+    "mb": 1.2
+   },
+   {
+    "id": "ES",
+    "f": "vertical",
+    "src": "videos/v3/famoso-es-vertical.mp4",
+    "dl": "1UwXZiapuQa-1DopelFE46BKW4M22zE6G",
+    "mb": 1.4
+   },
+   {
+    "id": "EN",
+    "f": "horizontal",
+    "src": "videos/v3/famoso-en-horizontal.mp4",
+    "dl": "1tXn9npjEtVs4tDBUiScReupHrQoaSckD",
+    "mb": 1.3
+   },
+   {
+    "id": "EN",
+    "f": "vertical",
+    "src": "videos/v3/famoso-en-vertical.mp4",
+    "dl": "1R6Mi_JK538G10LjpLfcP-_aRNlYcdy5p",
+    "mb": 1.5
+   }
+  ]
+ },
+ "CAT49": {
+  "para": "Productoras de espectáculos, teatros, festivales, productores de conciertos, salas y equipos de marketing de espectáculos en vivo.",
+  "idea": "Las funciones y recitales ya grabados se convierten en material para vender la próxima: le pedís al archivo «cada vez que la banda tocó su canción más pedida» y trae cada función y cada versión con el minuto en que empieza la canción.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/v3/escenario-es-horizontal.mp4",
+    "dl": "1IyzsLsjooMc-FlTXNie8xRSIEp9MaFaZ",
+    "mb": 1.0
+   },
+   {
+    "id": "ES",
+    "f": "vertical",
+    "src": "videos/v3/escenario-es-vertical.mp4",
+    "dl": "1yLjcPrT1JZ9BZhE82Sd111XT9zIrrdsl",
+    "mb": 1.2
+   },
+   {
+    "id": "EN",
+    "f": "horizontal",
+    "src": "videos/v3/escenario-en-horizontal.mp4",
+    "dl": "1upqGta3uqyG7bLZDDTw9Xh-txlaG0mJC",
+    "mb": 1.1
+   },
+   {
+    "id": "EN",
+    "f": "vertical",
+    "src": "videos/v3/escenario-en-vertical.mp4",
+    "dl": "1Aru2kfK_pc5V5IJ7U7QKmDen-pa04uY-",
+    "mb": 1.3
+   }
+  ]
+ },
+ "CAT50": {
+  "para": "Usuario final nuevo de un cliente de ViDeus Catalog (periodistas, documentalistas, archivistas, editores).",
+  "idea": "Cómo entrar a ViDeus Catalog y reconocer la pantalla de inicio: qué hace cada uno de los seis cuadros, cuáles son los tres que importan (Assets, Clips, Asistente) y dónde están el menú, el idioma y el cierre de sesión.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/tutoriales/tutorial-01-entrar-es-horizontal.mp4",
+    "dl": "1ePdO37izXcJ9lIyXS_alIj7xnq5F2uIn",
+    "mb": 3.1
+   }
+  ]
+ },
+ "CAT51": {
+  "para": "Usuario final y equipo de archivo de un cliente de ViDeus Catalog que va a cargar material.",
+  "idea": "Cómo subir un video a ViDeus Catalog y entender, por el color del puntito, en qué etapa está mientras la inteligencia artificial lo mira, lo escucha y lo describe sola.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/tutoriales/tutorial-02-subir-es-horizontal.mp4",
+    "dl": "1zfMDjgUhxjsu1c-zazjkpfT18Big-rOO",
+    "mb": 2.8
+   }
+  ]
+ },
+ "CAT52": {
+  "para": "Usuario final de un cliente (periodistas, documentalistas, archivistas) y equipo que administra el archivo.",
+  "idea": "Cómo usar uno por uno los filtros del panel de Assets (fecha, nombre, descripción, origen, estado, rostro, orador, entidades, tags) para encontrar un video entre 2.690, y cómo se combinan.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/tutoriales/tutorial-06-filtros-es-horizontal.mp4",
+    "dl": "1jwxre6Pt8vZsVFkcNOL13lDAT1uNCk3R",
+    "mb": 4.8
+   }
+  ]
+ },
+ "CAT53": {
+  "para": "Usuario final y responsables de archivo o documentación.",
+  "idea": "Al abrir la ficha de un video, ViDeus Catalog ya escribió solo el resumen, los temas (tags) y las entidades con un color según se haya hablado bien, mal o sin opinar; lo único que decide el usuario es si el video es confidencial.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/tutoriales/tutorial-04-ficha-es-horizontal.mp4",
+    "dl": "1V73WEXwvBxxsLDEhiAyupbOz9hcZcOlb",
+    "mb": 1.9
+   }
+  ]
+ },
+ "CAT54": {
+  "para": "Periodistas, editores, documentalistas y archivistas que buscan declaraciones o citas.",
+  "idea": "Cómo encontrar el momento exacto en que se dijo algo, buscando en la transcripción de un video (con la palabra pintada en amarillo y su hora) o en todo el archivo preguntándole al Asistente, y cómo ponerle nombre a las voces.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/tutoriales/tutorial-05-dicho-es-horizontal.mp4",
+    "dl": "1NuA17nvk-s4AphFzQRjZLPEyiE8JzNto",
+    "mb": 2.0
+   }
+  ]
+ },
+ "CAT55": {
+  "para": "Periodistas, documentalistas, equipos de archivo; el último tramo, administradores.",
+  "idea": "Cómo encontrar todos los videos y momentos de una persona por su cara y su voz (aunque nadie haya escrito su nombre), pedírselo al Asistente, nombrar a alguien sin nombre y unificar a una misma persona que quedó con dos nombres.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/tutoriales/tutorial-06-persona-es-horizontal.mp4",
+    "dl": "1EobI3u-fUk3uZ1TOsa5Klnr_SZDRekx_",
+    "mb": 3.3
+   }
+  ]
+ },
+ "CAT56": {
+  "para": "Editores, productores, documentalistas, archivos que buscan material de recurso.",
+  "idea": "ViDeus Catalog no solo escucha: también mira. Describe lo que se ve cada pocos segundos y lee el texto en pantalla, así que se puede buscar «atardecer» o un cartel aunque nadie lo haya nombrado en voz alta.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/tutoriales/tutorial-07-escenas-es-horizontal.mp4",
+    "dl": "1Ho8PV11DFZOKy05ep05bGBNbq0YfmGVa",
+    "mb": 1.9
+   }
+  ]
+ },
+ "CAT57": {
+  "para": "Usuario final del Asistente (periodistas, editores, productores).",
+  "idea": "Cómo preguntarle bien al Asistente: una buena pregunta tiene cuatro piezas (quién, de qué, cuándo y dónde), se puede afinar en la misma conversación, pedir una postura y pedir todo en un listado descargable.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/tutoriales/tutorial-08-pedir-es-horizontal.mp4",
+    "dl": "1kVlF0aci15oa37BXRTqPhYHnvm404VWy",
+    "mb": 2.0
+   }
+  ]
+ },
+ "CAT58": {
+  "para": "Equipos de redes y contenido de canales, medios o productoras.",
+  "idea": "El Asistente también propone ideas de contenido: le pedís tres reels con los momentos más divertidos del noticiero de hoy y te devuelve cada uno con su momento exacto, ganchos, títulos, sugerencias de edición y orden de publicación, y podés descargar el clip.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/tutoriales/tutorial-09-reels-es-horizontal.mp4",
+    "dl": "1JUfRD4GJu6bmjlsAFgV3fk_TIWy-Q2pU",
+    "mb": 1.3
+   }
+  ]
+ },
+ "CAT59": {
+  "para": "Canales de TV, equipos de noticias, deportes y postproducción con programas largos.",
+  "idea": "En vez de cortar a mano un noticiero de una hora, el Generador de Highlights de ViDeus Catalog lo divide solo en bloques (noticias, tandas, móviles, columnas) o separa las jugadas de un partido, crea un clip por cada una y se puede bajar todo junto desde Clips.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/tutoriales/tutorial-10-cortar-es-horizontal.mp4",
+    "dl": "1_4VrhhFmmlA4354_bJabOpC4-WUMxgr6",
+    "mb": 3.0
+   }
+  ]
+ },
+ "CAT60": {
+  "para": "Administradores de sistemas, responsables de TI o de archivo de un cliente.",
+  "idea": "Lo que necesita saber quien administra ViDeus Catalog: crear usuarios y grupos con sus permisos, revisar la bitácora de lo que hizo cada usuario y ver el estado del sistema (cuántos videos, horas, cuánto disco queda y qué funciones están activas).",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/tutoriales/tutorial-11-admin-es-horizontal.mp4",
+    "dl": "1HOI9iLHi66CZElW1ul4V0nUtj4Vbw1-F",
+    "mb": 2.2
+   }
+  ]
+ },
+ "CAT61": {
+  "para": "Cliente de ViDeus Catalog (o quien lo está evaluando) con un administrador o un usuario técnico que quiere conectar ChatGPT, Claude o Gemini al archivo. Para un cliente no técnico es secundario.",
+  "idea": "ViDeus Catalog también se usa desde tu propio asistente de IA (ChatGPT, Claude, Gemini u otro): se conecta una vez, con una dirección que da 3Way, y tu IA puede usar las herramientas del archivo.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/tutoriales/tutorial-12-conectar-ia-es-horizontal.mp4",
+    "dl": "15M5Lp9C5GEQQVoIOmRrh6AjtDD7dFt5F",
+    "mb": 1.7
+   }
+  ]
+ },
+ "CAT62": {
+  "para": "Cliente de Catalog que ya conectó su IA (o un editor/productor de noticias o deportes que arma compilados). Sirve también para mostrarle a un prospecto qué se logra con lenguaje natural.",
+  "idea": "Con tu IA conectada a ViDeus Catalog le pedís el video como se lo pedirías a una persona y te lo devuelve armado, en el largo y la calidad que quieras.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/tutoriales/tutorial-13-pedir-desde-ia-es-horizontal.mp4",
+    "dl": "1fA6xblQJmKcFMuXTIUcWAmlEnKpbyXFp",
+    "mb": 1.6
+   }
+  ]
+ },
+ "CAT01": {
+  "para": "Canales de TV, productoras, áreas de archivo y edición, que ya tienen años de material grabado (partidos, noticieros, recitales, programas).",
+  "idea": "Un archivo de TV viejo se puede buscar con tus palabras, se baja el clip justo y vuelve a salir al aire junto con lo de hoy.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/round2/catalog-completo.mp4",
+    "dl": null,
+    "mb": 11.3
+   }
+  ]
+ },
+ "CAT09": {
+  "para": "Visitantes de ferias y congresos de TV, medios, universidades, museos, clubes, empresas.",
+  "idea": "En 49 segundos, quien pasa por el stand entiende que ViDeus Catalog mira y escucha cada video, responde preguntas y lleva al minuto exacto sin que el archivo salga de tus servidores.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/loop/loop-stand-es-horizontal.mp4",
+    "dl": "1OIHNM6UyRN7KpJ9vjt_hkgVdtkJV94tC",
+    "mb": 1.5
+   },
+   {
+    "id": "ES",
+    "f": "vertical",
+    "src": "videos/loop/loop-stand-es-vertical.mp4",
+    "dl": "1CX_yNcvVJGkUEr6xNSfYvgLhRKXmetxh",
+    "mb": 1.6
+   },
+   {
+    "id": "EN",
+    "f": "horizontal",
+    "src": "videos/loop/loop-stand-en-horizontal.mp4",
+    "dl": "13ICdPKgdvBocv6JSnP0ucAg-MCfUF0DB",
+    "mb": 1.7
+   },
+   {
+    "id": "EN",
+    "f": "vertical",
+    "src": "videos/loop/loop-stand-en-vertical.mp4",
+    "dl": "1i6P2jNT2yYaW9ZwUi_8zE3m8tFFoljAg",
+    "mb": 1.9
+   }
+  ]
+ },
+ "CLI02": {
+  "para": "Canales de TV, productoras de noticias, equipos de redes o prensa de medios que necesitan sacar clips rápido de lo que se emite.",
+  "idea": "Clipping graba tus señales, corta mientras salen al aire, arma el clip solo (con título y resumen) y, si querés, lo sube a tu canal de YouTube.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/round2/clipping-anuncio.mp4",
+    "dl": null,
+    "mb": 1.5
+   }
+  ]
+ },
+ "CLI03": {
+  "para": "Productoras de noticias, canales y equipos de contenido que arman notas con material de varios días.",
+  "idea": "Con Clipping, una nota que necesita cinco momentos de la semana se arma en minutos: elegís señal, día y hora, salen cinco clips con nombre y se unen en un solo video con tu logo y tus subtítulos.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/round2/clipping-caso.mp4",
+    "dl": null,
+    "mb": 2.2
+   }
+  ]
+ },
+ "CLI04": {
+  "para": "Un interesado que quiere ver el producto funcionando sin leer ni escuchar mucho; también sirve de refuerzo en una demo.",
+  "idea": "Cómo se usa Clipping en cuatro pasos: elegís la señal, escribís qué buscar, pedís que salga en clips y el clip aparece en la lista con su inicio y su final.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/round2/clipping-presentacion.mp4",
+    "dl": null,
+    "mb": 1.2
+   }
+  ]
+ },
+ "CLI01": {
+  "para": "Canales de TV, productoras de noticias, equipos de prensa y redes de medios.",
+  "idea": "Clipping graba tus señales, corta mientras salen al aire, arma el clip solo con título y resumen, une varios clips en un solo video con tu logo y subtítulos, y lo deja listo para tu web o tu canal de YouTube.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/round2/clipping-completo.mp4",
+    "dl": null,
+    "mb": 7.7
+   }
+  ]
+ },
+ "MB03": {
+  "para": "Responsables de sala de control, operaciones técnicas de canales, cableoperadores.",
+  "idea": "En cuatro pasos: entran todas tus señales, las ves en una sola pantalla, si una falla te avisa y queda anotado qué pasó, en qué señal y a qué hora.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/round2/multiviewer-presentacion.mp4",
+    "dl": null,
+    "mb": 1.4
+   }
+  ]
+ },
+ "MB01": {
+  "para": "Canales de TV, cableoperadores y salas de control con muchas señales.",
+  "idea": "Multiviewer pone todas tus señales en un solo mosaico, mira imagen y audio todo el tiempo, te avisa cuando algo falla y deja registro; el mismo equipo controla más canales y más países.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/round2/multiviewer-completo.mp4",
+    "dl": null,
+    "mb": 11.8
+   }
+  ]
+ },
+ "MB02": {
+  "para": "Canales de TV, cableoperadores y operaciones técnicas.",
+  "idea": "Multiviewer reúne todas tus señales en un mosaico, vigila imagen y audio todo el tiempo y te avisa cuando algo falla, para que el mismo equipo controle más canales.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/round2/multiviewer.mp4",
+    "dl": null,
+    "mb": 2.8
+   }
+  ]
+ },
+ "AUD03": {
+  "para": "Agencias y anunciantes que pagan avisos, canales y radios que necesitan registro de lo emitido.",
+  "idea": "Auditor graba tus señales las 24 horas, podés volver a cualquier día y hora, y encontrás cada aviso que salió al aire con el canal, la hora y el video de ese momento.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/round2/auditor-presentacion.mp4",
+    "dl": null,
+    "mb": 1.2
+   }
+  ]
+ },
+ "AUD01": {
+  "para": "Canales de TV y radio, agencias de publicidad y anunciantes, organismos reguladores.",
+  "idea": "Auditor graba tus señales las 24 horas y te permite volver a cualquier momento, buscar una palabra y comprobar cuándo y en qué canal salió cada aviso.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/round2/auditor-completo.mp4",
+    "dl": null,
+    "mb": 7.3
+   }
+  ]
+ },
+ "AUD02": {
+  "para": "Canales de TV y radio, agencias de publicidad, anunciantes y reguladores.",
+  "idea": "Auditor graba tus señales las 24 horas y te permite volver a cualquier momento, buscar por palabra y comprobar cuándo y en qué canal salió cada aviso.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/round2/auditor.mp4",
+    "dl": null,
+    "mb": 2.7
+   }
+  ],
+  "mbReh": 23.7
+ },
+ "RR01": {
+  "para": "Cableoperadores y operadores con una grilla grande de canales.",
+  "idea": "Round Robin recorre tu grilla de canales por vos, guarda cómo estaba cada señal con fecha y hora, te avisa si un canal falla y te deja volver al momento exacto en que falló.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/round2/roundrobin-completo.mp4",
+    "dl": null,
+    "mb": 9.6
+   }
+  ]
+ },
+ "ECO01": {
+  "para": "Grupos de medios, canales de TV y cableoperadores que no conocen la empresa y todavía no saben qué producto les interesa.",
+  "idea": "Los cinco productos de ViDeus (Multiviewer, Round Robin, Auditor, Clipping, Catalog) forman una sola línea que va de la señal en vivo al archivo, y reemplazan el trabajo que hoy pasa por demasiadas manos.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/round2/ecosistema-pantallas.mp4",
+    "dl": null,
+    "mb": 8.5
+   }
+  ]
+ },
+ "ECO02": {
+  "para": "Grupos de medios, canales de TV y cableoperadores que no conocen la empresa y todavía no saben qué producto les interesa.",
+  "idea": "Los cinco productos de ViDeus (Multiviewer, Round Robin, Auditor, Clipping, Catalog) forman una sola línea que va de la señal en vivo al archivo, y reemplazan el trabajo que hoy pasa por demasiadas manos.",
+  "v": [
+   {
+    "id": "ES",
+    "f": "horizontal",
+    "src": "videos/round2/ecosistema-cinta.mp4",
+    "dl": null,
+    "mb": 8.7
+   }
+  ]
+ }
+}

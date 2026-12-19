@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Videos listos · 3Way</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root { color-scheme: dark; --bg:#17191a; --panel:#212426; --line:#33383a; --fg:#eef0ee; --muted:#9aa3a3; --orange:#e0623a; --va:#3ddc84; --display:"Archivo","Helvetica Neue",Arial,sans-serif; --body:"IBM Plex Sans",-apple-system,"Segoe UI",sans-serif; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--fg); font:15px/1.45 var(--body); }
+a { color:inherit; }
+button, select, input, textarea { font:inherit; color:inherit; }
+:focus-visible { outline:2px solid var(--va); outline-offset:2px; }
+header, main { max-width:1240px; margin:0 auto; padding:0 16px; }
+header { padding-top:28px; }
+.menu { display:flex; flex-wrap:wrap; gap:10px 18px; align-items:center; padding-bottom:16px; margin-bottom:18px; border-bottom:1px solid var(--line); }
+.menu b { font:800 17px var(--display); }
+.menu div { display:flex; gap:8px; }
+.menu a { display:flex; align-items:center; min-height:44px; padding:0 16px; border:1px solid var(--line); border-radius:10px; color:var(--fg); font-size:15px; font-weight:600; text-decoration:none; margin:0; }
+.menu a:hover { border-color:var(--fg); }
+.menu a[aria-current] { background:var(--fg); color:var(--bg); border-color:var(--fg); }
+@media (max-width:520px) { .menu div { width:100%; } .menu a { flex:1; justify-content:center; padding:0 8px; } }
+h1 { font:800 clamp(26px,4vw,38px)/1.1 var(--display); margin:10px 0 6px; }
+.intro { color:var(--muted); margin:0 0 12px; max-width:62ch; }
+select, input, textarea { width:100%; background:var(--panel); border:1px solid var(--line); border-radius:9px; padding:9px 10px; margin-top:4px; }
+.status { display:flex; gap:12px; justify-content:space-between; color:var(--muted); font-size:13px; margin:14px 0; flex-wrap:wrap; }
+.status b { color:var(--fg); }
+.grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr)); gap:14px; padding-bottom:60px; }
+.card { background:var(--panel); border:1px solid var(--line); border-radius:12px; overflow:hidden; display:flex; flex-direction:column; }
+.th { position:relative; display:block; width:100%; aspect-ratio:16/9; padding:0; border:0; background:#000; cursor:pointer; }
+.th img { width:100%; height:100%; object-fit:cover; display:block; }
+.dur { position:absolute; right:6px; bottom:6px; background:rgba(0,0,0,.75); font-size:12px; padding:1px 6px; border-radius:4px; }
+.score { position:absolute; left:8px; top:8px; background:var(--va); color:#0b1a10; font:800 15px var(--display); padding:3px 9px; border-radius:8px; }
+.score.no { background:rgba(0,0,0,.75); color:var(--muted); font:500 12px var(--body); }
+.b { padding:12px; display:flex; flex-direction:column; gap:6px; flex:1; }
+.k { font-size:12px; color:var(--muted); } .k b { color:var(--orange); }
+h2 { font:600 16px/1.3 var(--body); margin:0; }
+.para { font-size:14px; margin:0; } .para span { color:var(--muted); }
+.used { font-size:13px; color:var(--va); }
+.acts { display:flex; gap:8px; margin-top:auto; padding-top:8px; }
+.btn { flex:1; text-align:center; text-decoration:none; border:1px solid var(--line); background:none; border-radius:9px; padding:8px 10px; font-weight:600; font-size:14px; cursor:pointer; }
+.btn:hover { border-color:var(--fg); } .btn.p { background:var(--fg); color:var(--bg); border-color:var(--fg); }
+.empty { color:var(--muted); padding:50px 0; text-align:center; grid-column:1/-1; }
+dialog { width:min(900px,100% - 16px); max-height:calc(100dvh - 16px); background:var(--panel); color:var(--fg); border:1px solid var(--line); border-radius:14px; padding:0; overflow-y:auto; }
+dialog::backdrop { background:rgba(0,0,0,.7); }
+dialog video { width:100%; max-height:34vh; background:#000; display:block; }
+.x { position:sticky; float:right; margin:10px 10px -50px 0; top:10px; z-index:2; width:40px; height:40px; border-radius:50%; border:1px solid rgba(255,255,255,.3); background:rgba(0,0,0,.65); color:#fff; cursor:pointer; }
+.d { padding:16px; } .d h2 { font:800 21px var(--display); }
+.vers { display:flex; flex-wrap:wrap; gap:6px; margin:12px 0; }
+.vers button, .pts button { border:1px solid var(--line); background:none; border-radius:8px; padding:7px 11px; cursor:pointer; color:var(--muted); }
+.vers [aria-pressed=true], .pts [aria-pressed=true] { background:var(--fg); color:var(--bg); border-color:var(--fg); }
+.row { display:flex; flex-wrap:wrap; gap:8px; } .row .btn { flex:0 1 auto; padding:10px 14px; }
+.hint { font-size:13px; color:var(--muted); margin:8px 0 0; }
+section { border-top:1px solid var(--line); margin-top:18px; padding-top:14px; } h3 { font:600 15px var(--body); margin:0 0 8px; }
+.pts { display:grid; grid-template-columns:repeat(10,1fr); gap:5px; } .pts button { padding:9px 0; }
+ul { margin:0 0 12px; padding-left:18px; } li { margin-bottom:4px; overflow-wrap:anywhere; }
+textarea { min-height:76px; resize:vertical; }
+.save { margin-top:10px; }
+.msg { font-size:13px; color:var(--muted); margin-left:10px; }
+.test { background:#ffd60a; color:#1a1600; padding:6px 16px; text-align:center; font-weight:600; font-size:13px; }
+
+[hidden] { display:none !important; }
+label { font-size:13px; color:var(--muted); }
+.tabs { display:flex; gap:8px; margin:0 0 14px; }
+.tabs button { border:0; border-bottom:3px solid transparent; background:none; padding:10px 4px; margin-right:12px; font-weight:600; color:var(--muted); cursor:pointer; }
+.tabs [aria-pressed=true] { color:var(--fg); border-color:var(--va); }
+.find { display:flex; gap:8px; } .find input { margin:0; min-height:46px; flex:1; min-width:0; }
+.find button { white-space:nowrap; flex:0 0 auto; }
+.more { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; margin-top:10px; }
+.btn { min-height:44px; }
+.card .btn { width:100%; }
+h3 { font-size:16px; }
+.chips { display:flex; flex-wrap:wrap; gap:8px; }
+.chips button { min-height:44px; padding:8px 14px; border:1px solid var(--line); border-radius:22px; background:none; cursor:pointer; font-weight:500; }
+.chips button:hover { border-color:var(--fg); } .chips [aria-pressed=true] { background:var(--fg); color:var(--bg); border-color:var(--fg); }
+.step { margin-top:16px; } .step .btn { padding:11px 16px; }
+.pts button { min-height:44px; padding:0; }
+details { border-top:1px solid var(--line); margin-top:20px; padding-top:6px; } summary { cursor:pointer; padding:10px 0; font-weight:600; }
+details details { border:0; margin:0; } details details summary { font-weight:400; color:var(--muted); }
+.warn { color:#ffcf5c; font-size:13px; margin:8px 0 0; }
+.ok { background:rgba(61,220,132,.12); border:1px solid var(--va); border-radius:10px; padding:12px; margin-top:16px; }
+.uses { width:100%; border-collapse:collapse; margin:14px 0 60px; } .uses th { text-align:left; font-size:12px; color:var(--muted); font-weight:500; }
+.uses th, .uses td { padding:10px 12px 10px 0; border-bottom:1px solid var(--line); vertical-align:top; overflow-wrap:anywhere; }
+.lk { background:none; border:0; padding:4px 0; text-decoration:underline; cursor:pointer; color:var(--muted); } .lk.need { color:#ffcf5c; }
+.top { display:grid; grid-template-columns:1fr auto; gap:14px 24px; align-items:start; } .top .hint { margin:4px 0 0; }
+.lleva { max-width:430px; } .lleva .row { justify-content:flex-end; } .lleva label { display:flex; align-items:center; justify-content:flex-end; gap:8px; margin-top:8px; } .lleva select { width:auto; margin:0; }
+.anota { border-top:1px solid var(--line); margin:18px 0 14px; padding-top:16px; font-size:17px; }
+.paso3 { display:grid; grid-template-columns:30px 1fr; gap:12px; margin-bottom:20px; } .paso3 > div { min-width:0; }
+.num { width:30px; height:30px; border-radius:50%; background:var(--va); color:#0b1a10; display:grid; place-items:center; font:800 15px var(--display); }
+h4 { font:600 15px/30px var(--body); margin:0 0 6px; } #dl2 { display:block; margin-top:12px; }
+.dos { display:grid; grid-template-columns:1fr 170px; gap:10px; margin-bottom:10px; } .fin { padding-left:42px; }
+.caja { display:grid; grid-template-columns:1fr auto; gap:10px; } .caja textarea { margin:0; min-height:98px; } .caja > div { display:flex; flex-direction:column; gap:8px; } .caja .btn { flex:0 0 auto; padding:8px 14px; }
+h4 small { color:var(--muted); font-weight:400; font-size:13px; }
+.ef { display:flex; gap:6px; } .ef input { margin:0; min-width:150px; } .paso { width:auto; margin:0; padding:6px 8px; }
+.mic { flex:0 0 auto; display:inline-flex; align-items:center; justify-content:center; gap:6px; } .mic.on { background:#ff4d42; border-color:#ff4d42; color:#fff; }
+.bar { display:flex; flex-wrap:wrap; gap:10px; align-items:center; } .bar .btn { flex:0 0 auto; padding:10px 16px; }
+@media (max-width:560px) {
+  .top { grid-template-columns:1fr; } .lleva .row, .lleva label { justify-content:flex-start; } .dos { grid-template-columns:1fr; } .paso3 { grid-template-columns:1fr; gap:4px; } .num { float:left; } .paso3 h4 { margin-top:-34px; padding-left:40px; margin-bottom:10px; } .fin { padding-left:0; }
+  .pts { grid-template-columns:repeat(5,1fr); } dialog video { max-height:34vh; }
+  .uses thead { display:none; } .uses tr { display:block; border-bottom:1px solid var(--line); padding:10px 0; } .uses td { display:block; border:0; padding:2px 0; }
+}
+</style>
+</head>
+<body>
+<div class="test" id="test" hidden>Versión de prueba: lo que guardes queda solo en este navegador.</div>
+<header>
+  <nav class="menu" aria-label="Videos 3Way"><b>Videos 3Way</b><div><a href="../revisar/">1. Revisar videos</a><a href="../listos/" aria-current="page">2. Videos listos</a></div></nav>
+  <h1>Videos listos</h1>
+  <p class="intro" id="guia"></p>
+  <div class="tabs" role="group" aria-label="Sección"><button type="button" data-tab="elegir" aria-pressed="true">Elegir un video</button><button type="button" data-tab="usados" aria-pressed="false">Usados</button></div>
+</header>
+<main>
+<div id="elegir">
+  <div class="find"><input id="q" type="search" aria-label="Buscar" placeholder="¿Para quién es? Universidad, noticias…"><button type="button" class="btn mic" data-mic="q" aria-label="Buscar hablando" title="Buscar hablando" hidden><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button><button type="button" class="btn" id="fb" aria-expanded="false" aria-controls="more">Filtros</button></div>
+  <div class="more" id="more" hidden>
+    <label>Producto<select id="prod"></select></label>
+    <label>Idioma<select id="lang"><option value="ES">Español</option><option value="EN">Inglés</option><option value="PT">Portugués</option></select></label>
+    <label>Formato<select id="fmt"><option value="horizontal">Horizontal</option><option value="vertical">Vertical</option></select></label>
+  </div>
+  <div class="status"><span id="count" role="status"></span><span id="sync"></span></div>
+  <div class="grid" id="grid"></div>
+</div>
+<div id="usados" hidden>
+  <div class="bar"><div class="chips" role="group" aria-label="Período"><button type="button" data-p="7" aria-pressed="true">Últimos 7 días</button><button type="button" data-p="0" aria-pressed="false">Todos</button></div><button type="button" class="btn" id="rep">Copiar reporte</button><span class="msg" id="mr" role="status"></span></div>
+  <div id="tabla"></div>
+</div>
+</main>
+
+<dialog id="dlg" aria-labelledby="dt">
+  <button type="button" class="x" id="x" aria-label="Cerrar">✕</button>
+  <video id="vid" controls playsinline preload="metadata"></video>
+  <div class="d">
+    <div class="top"><div><h2 id="dt"></h2><p class="hint" id="dk"></p></div>
+      <div class="lleva"><div class="row" id="files"></div><div id="hint"></div></div></div>
+    <p class="warn" id="warn"></p>
+    <form id="uf" novalidate>
+      <h3 class="anota">Anotá dónde lo usás</h3>
+      <div class="paso3"><span class="num">1</span><div><h4>¿Dónde lo usás?</h4><div class="chips" id="canal" role="group" aria-label="Dónde lo usás"></div>
+        <p class="hint" id="redes" hidden></p>
+        <label id="dl2" hidden><span id="dl2t"></span> (opcional)<input id="u-d"></label></div></div>
+      <div class="paso3"><span class="num">2</span><div><h4>¿A quién se lo mandás? <small>(opcional)</small></h4><div class="chips" id="rubro" role="group" aria-label="A quién se lo mandás"></div></div></div>
+      <div class="paso3"><span class="num">3</span><div><h4>Los datos</h4>
+        <div class="dos"><label>Link del mail o posteo (opcional, se puede agregar después)<input id="u-l" type="url" placeholder="https://"></label><label>Fecha<input id="u-f" type="date" required></label></div>
+        <p class="hint" id="soy"></p><label id="ql">¿Quién lo usó? Esta compu lo va a recordar</label><div class="chips" id="quien" role="group" aria-labelledby="ql" style="margin-top:6px"></div></div></div>
+      <div class="fin"><button class="btn p" id="us">Guardar en «Usados»</button><span class="msg" id="mu" role="status"></span></div>
+    </form>
+    <div class="ok" id="ok" role="status" hidden></div>
+    <details id="extra"><summary>Puntaje del video y a quién le sirve</summary>
+      <h3 style="margin-top:8px">Puntaje del video, del 1 al 10 <span class="msg" id="mp" role="status"></span></h3><div class="pts" id="pts" role="group" aria-label="Puntaje del 1 al 10"></div>
+      <div class="step"><h3><label for="para" style="all:unset">¿A quién le sirve este video?</label></h3><div class="caja"><textarea id="para"></textarea><div><button type="button" class="btn mic" data-mic="para" hidden><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg> <span>Dictar</span></button><button type="button" class="btn" id="sf">Guardar descripción</button></div></div><span class="msg" id="mf" role="status"></span></div>
+      <div class="step" id="antes"><h3>Ya se usó en</h3><ul id="usos"></ul></div>
+      <details id="nota"><summary>Ver comentario de la revisión</summary><p class="hint" id="seba"></p></details>
+    </details>
+  </div>
+</dialog>
+
+<script>
+// Same Google Form and Sheet as /revisar/. The form only accepts Va / No va / Borrado, so score+text and uses travel as
+// extra rows whose video code ends in "/ficha" or "/uso". /revisar/ ignores those codes, so verdicts are never touched.
+// Each use has an Id: sending the same Id again edits it (e.g. adds the link), and «Borrado» removes it.
+const FORM = "https://docs.google.com/forms/d/e/1FAIpQLSfwyX-TPMGvGTJsHrS1UFgchI4kN-LQz7iamSwZWvlzRxwaGQ/formResponse";
+const F_V = "entry.1256890529", F_N = "entry.761398995", F_C = "entry.1095167524";
+const SHEET = "1m52hhtEBHx6461R_22xVf1B3hnJeNuaBxVoAHCX79hI";
+const TEST = /^(localhost|127\.0\.0\.1)$/.test(location.hostname), LIVE = "https://camussicamusica.github.io/videus/";
+const BASE = TEST ? LIVE : "../", LKEY = "listos3way" + (TEST ? ".test" : "") + ".v2";
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const dur = s => `${Math.floor(s/60)}:${String(s%60).padStart(2,"0")}`, dia = f => String(f).split("-").reverse().join("/");
+const norm = s => String(s).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+const LANG = {ES:"Español", EN:"Inglés", PT:"Portugués"}, safe = u => /^https?:\/\//i.test(u || "") ? u : "";
+let videos = [], info = {}, rows = [], mine = [], cur = null, ver = null, pts = null, from = null, canal = "", rubro = "", quien = "", periodo = 7, savePts = 0;
+try { mine = JSON.parse(localStorage.getItem(LKEY) || "[]"); } catch (e) {}
+
+const parseF = n => ({ pts: +(/^Puntaje: (\d+)/m.exec(n) || [])[1] || null, para: (/^Sirve para: ([\s\S]*)/m.exec(n) || [])[1] || "" });
+const parseU = n => { const g = k => ((new RegExp("^" + k + ": (.*)$", "m").exec(n) || [])[1] || "").trim(); return { id:g("Id"), f:g("Fecha"), c:g("Canal"), q:g("Quién"), n:g("Para"), l:g("Link"), r:g("Resultado"), d:g("Detalle") }; };
+const CANALES = { "Mailing":"l", "Mail personal":"l", "WhatsApp":"l", "LinkedIn":"o", "Instagram":"o", "YouTube":"o", "Otro":"lo" };   // l = light copy, o = Drive original
+const CUENTA = { "Mailing":["¿Con qué mail lo mandás?", "Ej: ventas, o el asunto del mailing"], "Mail personal":["¿Con qué mail lo mandás?", "Ej: el de Diego"], "WhatsApp":["¿Desde qué WhatsApp?", "Ej: el de 3Way"], "LinkedIn":["¿En qué cuenta?", "Ej: la de Diego"], "Instagram":["¿En qué cuenta?", "Ej: la de 3Way"], "YouTube":["¿En qué canal?", "Ej: el de 3Way"], "Otro":["¿Dónde?", "Ej: en una reunión"] };
+const RUBROS = ["Canal de TV", "Productora", "Universidad", "Gobierno", "Empresa", "Varios"], PASO = ["Sin respuesta", "Respondieron", "Hubo reunión"];
+const GENTE = ["Andrés", "Diego", "Sofi", "Seba", "Guille", "Otro"];
+try { quien = localStorage.getItem("listos3way.quien") || ""; } catch (e) {}
+const last = code => [...rows, ...mine].filter(r => r.c === code).sort((a, b) => a.t - b.t).pop();
+function verdict(v) {
+  const s = last(v.code); if (!s || s.v !== "Va") return false;
+  return !v.rehecho || v.rehecho.sigueAprobada || s.t >= Date.parse(v.rehecho.fecha);
+}
+function ficha(code) { const r = last(code + "/ficha"); return r ? parseF(r.n) : { pts: null, para: (info[code] || {}).para || "" }; }
+function usos(code) {
+  const m = new Map(((info[code] || {}).usos || []).map((u, i) => [`${code}-${i}`, { ...u, id:`${code}-${i}`, code }]));
+  [...rows, ...mine].filter(r => r.c === code + "/uso").sort((a, b) => a.t - b.t).forEach(r => { const u = parseU(r.n); if (r.v === "Borrado") m.delete(u.id); else m.set(u.id, { ...u, code }); });
+  return [...m.values()].sort((a, b) => b.f.localeCompare(a.f));
+}
+const hoy = (d = 0) => new Date(Date.now() - d * 864e5 - new Date().getTimezoneOffset() * 6e4).toISOString().slice(0, 10);
+function versions(v) {   // a remade video replaces all the older cuts, unless the approved one still stands
+  if (v.rehecho && !v.rehecho.sigueAprobada) return [{ id:"ES", f:"horizontal", src:v.rehecho.video.replace("../", ""), mb:info[v.code].mbReh }];
+  return info[v.code].v;
+}
+const pickV = (v, f = $("#fmt").value) => versions(v).find(w => w.id === $("#lang").value && w.f === f);
+
+function render() {
+  const words = norm($("#q").value.trim()).split(/\s+/).filter(Boolean), p = $("#prod").value, all = videos.filter(verdict);
+  const rank = v => { const t = norm(v.titulo), f = norm(ficha(v.code).para), r = norm([v.code, v.producto, v.categoria, info[v.code].idea, (last(v.code) || {}).n].join(" ")); let s = 0; for (const w of words) { const k = t.includes(w) ? 3 : f.includes(w) ? 2 : r.includes(w) ? 1 : 0; if (!k) return 0; s += k; } return s || 1; };
+  const list = all.map(v => ({ v, r:rank(v), s:ficha(v.code).pts || 0 })).filter(x => x.r && (!p || x.v.producto === p) && pickV(x.v)).sort((a, b) => b.r - a.r || b.s - a.s || (a.v.top || 99) - (b.v.top || 99)).map(x => x.v);
+  $("#count").innerHTML = `<b>${list.length}</b> videos · ${LANG[$("#lang").value]} · ${$("#fmt").value}${p ? " · " + esc(p) : ""}`;
+  $("#grid").innerHTML = list.map(v => { const f = ficha(v.code), u = usos(v.code);
+    return `<article class="card"><button type="button" class="th" data-o="${v.code}" tabindex="-1" aria-hidden="true"><img loading="lazy" alt="" src="${thumb(v)}">${f.pts ? `<span class="score">${f.pts}</span>` : ""}<span class="dur">${dur(v.dur)}</span></button>
+    <div class="b"><h2>${esc(v.titulo)}</h2><p class="para"><span>Para:</span> ${esc(f.para)}</p>
+    ${u.length ? `<div class="used">Usado ${u.length === 1 ? "1 vez" : u.length + " veces"} · ${esc(u[0].c)} ${dia(u[0].f)}</div>` : ""}
+    <div class="acts"><button type="button" class="btn p" data-o="${v.code}" aria-label="Usar ${esc(v.titulo)}">Usar este video</button></div></div></article>`; }).join("")
+    || `<p class="empty">${$("#lang").value === "PT" ? "Todavía no hay videos en portugués." : all.length ? "No hay videos con esa búsqueda. Probá otra palabra o cambiá los filtros." : "Esperando la lista de videos…"}</p>`;
+  if (!(edit && edit.k === "link")) paintT();
+}
+const thumb = v => `../revisar/thumbs/${v.thumb || v.code}.jpg`, titulo = c => (videos.find(v => v.code === c) || {}).titulo || c;
+let edit = null;   // row being edited in «Usados»: { id, k:"link" | "del" }
+const at = u => `data-id="${esc(u.id)}" data-c="${u.code}"`, ed = (u, k) => edit && edit.id === u.id && edit.k === k;
+const link = u => ed(u, "link") ? `<form class="ef" ${at(u)}><input type="url" required aria-label="Link del mail o posteo" placeholder="https://" value="${esc(u.l)}"><button class="btn p">Guardar</button></form>`
+  : safe(u.l) ? `<a href="${esc(safe(u.l))}" target="_blank" rel="noopener">Ver ↗</a>` : `<button type="button" class="lk need" data-e="link" ${at(u)}>Agregar link</button>`;
+const borrar = u => ed(u, "del") ? `¿Borrar? <button type="button" class="lk need" data-e="si" ${at(u)}>Sí</button> <button type="button" class="lk" data-e="no" ${at(u)}>No</button>` : `<button type="button" class="lk" data-e="del" ${at(u)}>Borrar</button>`;
+const paso = u => `<select class="paso" aria-label="Qué pasó" ${at(u)}><option value="">¿Qué pasó?</option>${PASO.map(x => `<option ${x === u.r ? "selected" : ""}>${x}</option>`).join("")}</select>`;
+const buscaU = b => usos(b.dataset.c).find(u => u.id === b.dataset.id);
+const lista = () => videos.flatMap(v => usos(v.code)).filter(u => !periodo || u.f >= hoy(periodo - 1)).sort((a, b) => b.f.localeCompare(a.f));
+function paintT() {
+  const l = lista(), sin = l.filter(u => !safe(u.l)).length; $("#rep").disabled = !l.length;
+  $("[data-tab=usados]").textContent = sin ? `Usados · ${sin} sin link` : "Usados";
+  $("#tabla").innerHTML = l.length ? `<table class="uses"><thead><tr><th>Fecha</th><th>Video</th><th>Dónde</th><th>Quién</th><th>A quién</th><th>Link</th><th>¿Qué pasó?</th><th></th></tr></thead><tbody>${l.map(u => `<tr><td>${dia(u.f)}</td><td><b>${esc(titulo(u.code))}</b></td><td>${esc(u.c)}${u.d ? `<br><small style="color:var(--muted)">${esc(u.d)}</small>` : ""}</td><td>${esc(u.q)}</td><td>${esc(u.n)}</td><td>${link(u)}</td><td>${paso(u)}</td><td>${borrar(u)}</td></tr>`).join("")}</tbody></table>` : `<p class="empty">Todavía no se anotó ningún uso${periodo ? " en los últimos 7 días" : ""}.</p>`;
+}
+function open(code) {
+  cur = videos.find(v => v.code === code); if (!cur || !info[code]) return;
+  from = code; ver = pickV(cur) || versions(cur)[0]; canal = rubro = ""; const f = ficha(code), n = (last(code) || {}).n; pts = f.pts;
+  $("#dt").textContent = cur.titulo; $("#dk").textContent = `${cur.producto} · ${dur(cur.dur)} · ${cur.code}`;
+  $("#para").value = f.para; $("#nota").hidden = !n; $("#seba").textContent = n || ""; $("#extra").open = $("#nota").open = false;
+  $("#uf").reset(); $("#u-f").value = hoy(); ["#mf", "#mu", "#mp"].forEach(s => $(s).textContent = ""); $("#ok").hidden = true; $("#uf").hidden = false;
+  $("#vid").poster = thumb(cur); paintC(); paintP(); paintU(); if (!$("#dlg").open) $("#dlg").showModal(); $("#dlg").scrollTop = 0;
+  history.replaceState(null, "", "#" + code);
+}
+function paintC() {
+  $("#canal").innerHTML = Object.keys(CANALES).map(c => `<button type="button" data-canal="${c}" aria-pressed="${c === canal}">${c}</button>`).join("");
+  $("#rubro").innerHTML = RUBROS.map(c => `<button type="button" data-rubro="${c}" aria-pressed="${c === rubro}">${c}</button>`).join("");
+  $("#quien").innerHTML = GENTE.map(c => `<button type="button" data-quien="${c}" aria-pressed="${c === quien}">${c}</button>`).join("");
+  paintQ(!quien); const s = BASE + ver.src; if (!$("#vid").src.endsWith(ver.src)) $("#vid").src = s;
+  const redes = CANALES[canal] === "o", d = ver.dl ? `https://drive.google.com/file/d/${ver.dl}/view` : ver.id === "ES" && ver.f === "horizontal" && !(cur.rehecho && !cur.rehecho.sigueAprobada) ? cur.drive_url : "";
+  $("#files").innerHTML = `<a class="btn p" href="${s}" download>Descargar video${ver.mb ? ` · ${String(ver.mb).replace(".", ",")} MB` : ""}</a><button type="button" class="btn" id="cp">Copiar link</button>`;
+  const vs = versions(cur);
+  $("#hint").innerHTML = vs.length > 1 ? `<label>Versión <select id="vs">${vs.map((w, i) => `<option value="${i}" ${w === ver ? "selected" : ""}>${LANG[w.id]} · ${w.f}</option>`).join("")}</select></label>` : "";
+  $("#redes").hidden = !redes; $("#redes").innerHTML = d ? `Para publicar, usá el de buena calidad: <a href="${d}" target="_blank" rel="noopener">Abrir original en Drive ↗</a>` : "Este video no tiene original en Drive: es la copia liviana.";
+  $("#dl2").hidden = !canal; if (canal) { $("#dl2t").textContent = CUENTA[canal][0]; $("#u-d").placeholder = CUENTA[canal][1]; }
+  $("#warn").textContent = [ver.mb > 5 && /^Mail/.test(canal) ? "Pesa más de 5 MB: en un mail conviene mandar el link." : "", ver.id !== "ES" || ver.f !== "horizontal" ? "Seba aprobó la versión en español horizontal. Mirá esta antes de mandarla." : ""].filter(Boolean).join(" ");
+}
+function paintQ(ask) { $("#ql").hidden = $("#quien").hidden = !ask; $("#soy").hidden = ask; $("#soy").innerHTML = `Lo usó <b style="color:var(--fg)">${esc(quien)}</b> · <button type="button" class="lk" id="otro">Cambiar</button>`; }
+function paintP() { $("#pts").innerHTML = Array.from({length:10}, (_, i) => `<button type="button" data-n="${i+1}" aria-pressed="${pts === i+1}">${i+1}</button>`).join(""); }
+function paintU() { $("#usos").innerHTML = usos(cur.code).map(u => `<li>${dia(u.f)} · ${[u.c, u.d, u.q, u.n].filter(Boolean).map(esc).join(" · ")}${safe(u.l) ? ` · <a href="${esc(safe(u.l))}" target="_blank" rel="noopener">Ver ↗</a>` : ""}</li>`).join(""); $("#antes").hidden = !usos(cur.code).length; }
+async function send(code, kind, n, v = "Va") {
+  const c = code + "/" + kind;
+  if (!TEST) await fetch(FORM, { method:"POST", mode:"no-cors", body:new URLSearchParams({ [F_V]:v, [F_N]:n, [F_C]:c }) });
+  mine.push({ c, v, n, t:Date.now() }); try { localStorage.setItem(LKEY, JSON.stringify(mine)); } catch (e) {}
+  render();
+}
+const one = s => String(s || "").replace(/\s+/g, " ").trim();
+const uso = (u, v) => send(u.code, "uso", `Id: ${u.id}\nFecha: ${u.f}\nCanal: ${u.c}\nQuién: ${one(u.q)}\nPara: ${one(u.n)}\nLink: ${one(u.l)}\nResultado: ${one(u.r)}\nDetalle: ${one(u.d)}`, v);
+const sendF = (code, p, t) => send(code, "ficha", `${p ? `Puntaje: ${p}\n` : ""}Sirve para: ${t.trim()}`);
+async function guard(btn, msg, fn, done = "Guardado ✓") { if (btn) btn.disabled = true; $(msg).textContent = "Guardando…"; let ok = true; try { await fn(); $(msg).textContent = done; } catch (e) { ok = false; $(msg).textContent = "No se pudo guardar. Probá de nuevo."; } if (btn) btn.disabled = false; return ok; }
+$("#sf").onclick = e => guard(e.target, "#mf", () => sendF(cur.code, ficha(cur.code).pts, $("#para").value));
+$("#uf").onsubmit = async e => { e.preventDefault(); if (!canal || !quien) { $("#mu").textContent = canal ? "Falta elegir quién lo usó, en el paso 3." : "Falta elegir dónde lo usás, en el paso 1."; return; }
+  const u = { code:cur.code, id:Date.now().toString(36) + Math.random().toString(36).slice(2, 6), f:$("#u-f").value, c:canal, q:quien, n:rubro, d:$("#u-d").value, l:$("#u-l").value };
+  if (await guard($("#us"), "#mu", () => uso(u), "")) { $("#uf").hidden = true; $("#ok").hidden = false; const falta = [!one(u.d) && (/^Mail/.test(u.c) ? "con qué mail" : u.c === "Otro" ? "dónde" : "la cuenta"), !u.n && "a quién", !u.l && "el link (se agrega en «Usados»)"].filter(Boolean);
+    $("#ok").innerHTML = `<b>Anotado ✓</b> ${[u.c, one(u.d), u.n, u.q, dia(u.f)].filter(Boolean).map(esc).join(" · ")}${falta.length ? `<br>Quedó sin: ${falta.join(", ")}.` : ""}<br><button type="button" class="btn" id="mas" style="margin-top:10px;padding:8px 14px">Anotar otro uso</button>`; paintU(); $("#ok").scrollIntoView({ block:"nearest" }); } };
+async function copy(t, b, msg) { const o = b.textContent; try { await navigator.clipboard.writeText(t); b.textContent = "Copiado ✓"; setTimeout(() => b.textContent = o, 1800); } catch (x) { prompt(msg, t); } }
+$("#rep").onclick = e => { const l = lista(), by = {}; l.forEach(u => by[u.c] = (by[u.c] || 0) + 1);
+  copy([`*Videos usados · ${periodo ? "últimos 7 días" : "todos"}*`, Object.entries(by).map(([c, n]) => `${c}: ${n}`).join(" · "), "", ...l.map(u => `• ${dia(u.f)} · ${titulo(u.code)} · ${[u.c, u.d, u.q, u.n, u.r].filter(Boolean).join(" · ")}${safe(u.l) ? "\n  " + u.l : " · falta el link"}`)].join("\n"), e.target, "Copiá el reporte:"); };
+document.addEventListener("click", e => {
+  const g = s => e.target.closest(s); let b;
+  if (b = g("[data-o]")) return open(b.dataset.o);
+  if (b = g("[data-canal]")) { canal = b.dataset.canal; if (canal === "Instagram") ver = pickV(cur, "vertical") || ver; else ver = pickV(cur) || versions(cur)[0]; paintC(); return; }
+  if (b = g("[data-rubro]")) { rubro = rubro === b.dataset.rubro ? "" : b.dataset.rubro; $("#rubro").querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x.dataset.rubro === rubro)); return; }
+  if (b = g("[data-quien]")) { quien = b.dataset.quien; try { localStorage.setItem("listos3way.quien", quien); } catch (x) {} $("#mu").textContent = ""; $("#quien").querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); paintQ(false); return; }
+  if (g("#mas")) { canal = rubro = ""; $("#uf").reset(); $("#u-f").value = hoy(); $("#ok").hidden = true; $("#uf").hidden = false; ver = pickV(cur) || versions(cur)[0]; paintC(); $("#uf").scrollIntoView({ block:"nearest" }); return; }
+  if (g("#otro")) return paintQ(true);
+  if (g("#cp")) return copy(new URL(BASE + ver.src, location.href).href, $("#cp"), "Copiá el link:");
+  if (b = g("[data-n]")) { pts = +b.dataset.n; paintP(); $("#mp").textContent = "Guardando…"; clearTimeout(savePts); const c = cur.code, p = pts; savePts = setTimeout(() => guard(null, "#mp", () => sendF(c, p, ficha(c).para)), 700); return; }
+  if (b = g("[data-tab]")) return tab(b.dataset.tab);
+  if (b = g("[data-p]")) { periodo = +b.dataset.p; document.querySelectorAll("[data-p]").forEach(x => x.setAttribute("aria-pressed", x === b)); return paintT(); }
+  if (b = g("[data-e]")) { const k = b.dataset.e, u = buscaU(b);
+    if (k === "si") { edit = null; return guard(null, "#mr", () => uso(u, "Borrado"), "Borrado ✓"); }
+    edit = k === "no" ? null : { id:u.id, k }; paintT(); const i = $("#tabla input"); if (i) i.focus(); }
+});
+// Voice to text with the browser's own recogniser; the buttons stay hidden where it does not exist (Firefox).
+const SR = window.SpeechRecognition || window.webkitSpeechRecognition; let oye = null;
+if (SR) document.querySelectorAll("[data-mic]").forEach(b => { b.hidden = false; b.onclick = () => {
+  if (oye) { oye.stop(); return; }
+  const t = $("#" + b.dataset.mic), busca = t.id === "q", base = busca || !t.value.trim() ? "" : t.value.trim() + " ", rec = oye = new SR();
+  rec.lang = "es-AR"; rec.interimResults = true; rec.continuous = !busca; b.classList.add("on"); b.setAttribute("aria-pressed", true);
+  rec.onresult = e => { let s = [...e.results].map(x => x[0].transcript).join(""); if (busca) s = s.replace(/[.,;!?¿¡]/g, ""); t.value = base + s.trim(); t.dispatchEvent(new Event("input")); };
+  rec.onerror = e => { const m = e.error === "not-allowed" ? "Permití el micrófono en el navegador para dictar." : e.error === "aborted" ? "" : "No te escuché. Probá de nuevo."; $(busca ? "#sync" : "#mf").textContent = m; };
+  rec.onend = () => { oye = null; b.classList.remove("on"); b.setAttribute("aria-pressed", false); };
+  try { rec.start(); } catch (x) { rec.onend(); }
+}; });
+$("#dlg").addEventListener("close", () => { if (oye) oye.stop(); });
+const GUIA = { elegir:"Estos videos ya están aprobados. Elegí uno, mandalo o publicalo, y anotá dónde lo usaste.", usados:"Acá hacemos el seguimiento: dónde se usó cada video, quién lo usó y qué pasó después." };
+$("#guia").textContent = GUIA.elegir;
+function tab(t) { $("#guia").textContent = GUIA[t]; ["elegir", "usados"].forEach(x => { $("#" + x).hidden = x !== t; $(`[data-tab=${x}]`).setAttribute("aria-pressed", x === t); }); history.replaceState(null, "", t === "usados" ? "#usados" : location.pathname); }
+$("#tabla").addEventListener("submit", e => { e.preventDefault(); const u = buscaU(e.target), l = e.target.querySelector("input").value; edit = null; guard(null, "#mr", () => uso({ ...u, l })); });
+$("#tabla").addEventListener("change", e => { if (e.target.matches(".paso")) guard(null, "#mr", () => uso({ ...buscaU(e.target), r:e.target.value })); });
+$("#dlg").addEventListener("change", e => { if (e.target.id === "vs") { ver = versions(cur)[+e.target.value]; paintC(); } });
+$("#fb").onclick = () => { const h = $("#more").hidden = !$("#more").hidden; $("#fb").setAttribute("aria-expanded", !h); };
+$("#x").onclick = () => $("#dlg").close();
+$("#dlg").addEventListener("click", e => { if (e.target === $("#dlg")) $("#dlg").close(); });
+$("#dlg").addEventListener("close", () => { $("#vid").pause(); $("#vid").removeAttribute("src"); $("#vid").load(); history.replaceState(null, "", location.pathname); const b = document.querySelector(`.acts [data-o="${from}"]`); if (b) b.focus(); });
+["#q", "#prod", "#lang", "#fmt"].forEach(s => $(s).addEventListener("input", render));
+
+function loadSheet() { return new Promise(res => {
+  const cb = "gviz_" + Date.now(), s = document.createElement("script"), end = ok => { clearTimeout(tm); delete window[cb]; s.remove(); res(ok); }, tm = setTimeout(() => end(false), 8000);
+  window[cb] = r => { try {
+    const L = r.table.cols.map(c => (c.label || "").toLowerCase()), iV = L.findIndex(c => c.includes("va")), iN = L.findIndex(c => c.includes("sirve")), iC = L.findIndex(c => c.startsWith("video"));
+    rows = r.table.rows.map(x => { const g = i => x.c[i] && x.c[i].v, m = /Date\((\d+),(\d+),(\d+),(\d+),(\d+),(\d+)/.exec(g(0) || ""); return { c:g(iC), v:g(iV), n:g(iN) || "", t:m ? new Date(+m[1], +m[2], +m[3], +m[4], +m[5], +m[6]).getTime() : 0 }; }).filter(x => x.c);
+    end(true); } catch (e) { end(false); } };
+  s.onerror = () => end(false); s.src = `https://docs.google.com/spreadsheets/d/${SHEET}/gviz/tq?tqx=responseHandler:${cb}&headers=1&t=${Date.now()}`; document.head.appendChild(s);
+}); }
+// If the Sheet cannot be read, keep working with the last copy this browser saw and retry every 4 s.
+const RKEY = "listos3way.planilla"; let retry = 0;
+try { rows = JSON.parse(localStorage.getItem(RKEY) || "[]"); } catch (e) {}
+async function refresh() {
+  clearTimeout(retry); const ok = await loadSheet();
+  if (ok) { try { localStorage.setItem(RKEY, JSON.stringify(rows)); } catch (e) {} } else retry = setTimeout(refresh, 4000);
+  $("#sync").textContent = ok ? "" : rows.length ? "Sin conexión: ves la última lista guardada. Reintentando…" : "No se pudo leer la planilla. Reintentando…"; render();
+}
+(async () => {
+  $("#test").hidden = !TEST;
+  [videos, info] = await Promise.all(["../revisar/videos.json", "listos.json"].map(u => fetch(u).then(r => r.json())));
+  $("#prod").innerHTML = `<option value="">Todos</option>` + [...new Set(videos.map(v => v.producto))].map(p => `<option>${esc(p)}</option>`).join("");
+  if (rows.length) render(); else $("#sync").textContent = "Cargando…";
+  await refresh();
+  const h = location.hash.slice(1).toUpperCase(); if (h === "USADOS") tab("usados"); else if (h) open(h);
+  setInterval(refresh, 30000);
+})();
+</script>
+</body>
+</html>
